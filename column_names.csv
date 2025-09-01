@@ -1,0 +1,2518 @@
+Column Names
+Case Identification
+Country code and phase
+Cluster number
+Household number
+Respondent's line number
+Ultimate area unit
+Women's individual sample weight (6 decimals)
+Month of interview
+Year of interview
+Date of interview (CMC)
+Date of interview Century Day Code (CDC)
+Respondent's month of birth
+Respondent's year of birth
+Date of birth (CMC)
+Respondent's current age
+Age in 5-year groups
+Completeness of age information
+Result of individual interview
+Day of interview
+CMC start of calendar
+Row of month of interview
+Length of calendar
+Number of calendar columns
+Ever-married sample
+Primary sampling unit
+Sample strata for sampling errors
+Stratification used in sample design
+State
+Type of place of residence
+Number of visits
+Interviewer identification
+Field supervisor
+Line number of husband
+Cluster altitude in meters
+Household selected for hemoglobin
+Selected for Domestic Violence module
+Language of questionnaire
+Language of interview
+Native language of respondent
+Translator used
+State
+Type of place of residence
+Years lived in place of residence
+Highest educational level
+Highest year of education
+Source of drinking water
+Time to get to water source
+Type of toilet facility
+Household has: electricity
+Household has: radio
+Household has: television
+Household has: refrigerator
+Household has: bicycle
+Household has: motorcycle/scooter
+Household has: car/truck
+Main floor material
+Main wall material
+Main roof material
+Religion
+Ethnicity
+Education in single years
+Usual resident or visitor
+Number of household members (listed)
+Number of children 5 and under in household (de jure)
+Number of eligible women in household (de facto)
+De jure region of residence
+De jure type of place of residence
+Educational attainment
+Relationship to household head
+Sex of household head
+Age of household head
+Household has: telephone (land-line)
+All woman factor - total
+All woman factor - urban/rural
+All woman factor - regional
+All woman factor - educational
+All woman factor - wealth index
+Literacy
+Frequency of reading newspaper or magazine
+Frequency of listening to radio
+Frequency of watching television
+Toilet facilities shared with other households
+Type of cooking fuel
+Away for more than one month in last 12 months
+Owns a mobile telephone
+Use mobile telephone for financial transactions
+Has an account in a bank or other financial institution
+Use of internet
+Wealth index combined
+Wealth index factor score combined (5 decimals)
+Wealth index for urban/rural
+Wealth index factor score for urban/rural (5 decimals)
+Type of mosquito bed net(s) slept under last night
+Birth column number
+Birth column number
+Birth column number
+Birth column number
+Birth column number
+Birth column number
+Birth column number
+Birth column number
+Birth column number
+Birth column number
+Birth order number
+Birth order number
+Birth order number
+Birth order number
+Birth order number
+Birth order number
+Birth order number
+Birth order number
+Birth order number
+Birth order number
+Child is twin
+Child is twin
+Child is twin
+Child is twin
+Child is twin
+Child is twin
+Child is twin
+Child is twin
+Child is twin
+Child is twin
+Month of birth
+Month of birth
+Month of birth
+Month of birth
+Month of birth
+Month of birth
+Month of birth
+Month of birth
+Month of birth
+Month of birth
+Year of birth
+Year of birth
+Year of birth
+Year of birth
+Year of birth
+Year of birth
+Year of birth
+Year of birth
+Year of birth
+Year of birth
+Date of birth (CMC)
+Date of birth (CMC)
+Date of birth (CMC)
+Date of birth (CMC)
+Date of birth (CMC)
+Date of birth (CMC)
+Date of birth (CMC)
+Date of birth (CMC)
+Date of birth (CMC)
+Date of birth (CMC)
+Sex of child
+Sex of child
+Sex of child
+Sex of child
+Sex of child
+Sex of child
+Sex of child
+Sex of child
+Sex of child
+Sex of child
+Child is alive
+Child is alive
+Child is alive
+Child is alive
+Child is alive
+Child is alive
+Child is alive
+Child is alive
+Child is alive
+Child is alive
+Age at death
+Age at death
+Age at death
+Age at death
+Age at death
+Age at death
+Age at death
+Age at death
+Age at death
+Age at death
+"Age at death (months, imputed)"
+"Age at death (months, imputed)"
+"Age at death (months, imputed)"
+"Age at death (months, imputed)"
+"Age at death (months, imputed)"
+"Age at death (months, imputed)"
+"Age at death (months, imputed)"
+"Age at death (months, imputed)"
+"Age at death (months, imputed)"
+"Age at death (months, imputed)"
+Current age of child
+Current age of child
+Current age of child
+Current age of child
+Current age of child
+Current age of child
+Current age of child
+Current age of child
+Current age of child
+Current age of child
+Child lives with whom
+Child lives with whom
+Child lives with whom
+Child lives with whom
+Child lives with whom
+Child lives with whom
+Child lives with whom
+Child lives with whom
+Child lives with whom
+Child lives with whom
+Completeness of information
+Completeness of information
+Completeness of information
+Completeness of information
+Completeness of information
+Completeness of information
+Completeness of information
+Completeness of information
+Completeness of information
+Completeness of information
+Preceding birth interval (months)
+Preceding birth interval (months)
+Preceding birth interval (months)
+Preceding birth interval (months)
+Preceding birth interval (months)
+Preceding birth interval (months)
+Preceding birth interval (months)
+Preceding birth interval (months)
+Preceding birth interval (months)
+Succeeding birth interval (months)
+Succeeding birth interval (months)
+Succeeding birth interval (months)
+Succeeding birth interval (months)
+Succeeding birth interval (months)
+Succeeding birth interval (months)
+Succeeding birth interval (months)
+Succeeding birth interval (months)
+Succeeding birth interval (months)
+Flag for age at death
+Flag for age at death
+Flag for age at death
+Flag for age at death
+Flag for age at death
+Flag for age at death
+Flag for age at death
+Flag for age at death
+Flag for age at death
+Flag for age at death
+Live birth between births
+Live birth between births
+Live birth between births
+Live birth between births
+Live birth between births
+Live birth between births
+Live birth between births
+Live birth between births
+Live birth between births
+Child's line number in household
+Child's line number in household
+Child's line number in household
+Child's line number in household
+Child's line number in household
+Child's line number in household
+Child's line number in household
+Child's line number in household
+Child's line number in household
+Child's line number in household
+Day of birth
+Day of birth
+Day of birth
+Day of birth
+Day of birth
+Day of birth
+Day of birth
+Day of birth
+Day of birth
+Day of birth
+Century Day Code of birth (CDC)
+Century Day Code of birth (CDC)
+Century Day Code of birth (CDC)
+Century Day Code of birth (CDC)
+Century Day Code of birth (CDC)
+Century Day Code of birth (CDC)
+Century Day Code of birth (CDC)
+Century Day Code of birth (CDC)
+Century Day Code of birth (CDC)
+Century Day Code of birth (CDC)
+Current age of child in months (months since birth for dead children)
+Current age of child in months (months since birth for dead children)
+Current age of child in months (months since birth for dead children)
+Current age of child in months (months since birth for dead children)
+Current age of child in months (months since birth for dead children)
+Current age of child in months (months since birth for dead children)
+Current age of child in months (months since birth for dead children)
+Current age of child in months (months since birth for dead children)
+Current age of child in months (months since birth for dead children)
+Current age of child in months (months since birth for dead children)
+Total children ever born
+Sons at home
+Daughters at home
+Sons elsewhere
+Daughters elsewhere
+Sons who have died
+Daughters who have died
+Births in last five years
+Births in past year
+Births in month of interview
+Date of first birth (CMC)
+Age of respondent at 1st birth
+Currently pregnant
+Duration of current pregnancy
+Time since last menstrual period
+Menstruated in last six weeks
+Knowledge of ovulatory cycle
+Number of living children
+Living children + current pregnancy
+Living children + current pregnancy (grouped)
+Marriage to first birth interval (months)
+Last birth to interview (months)
+Completeness of current pregnancy information
+Entries in birth history
+Current pregnancy wanted
+Time since last period (comp) (months)
+Flag for last period
+Ever had a terminated pregnancy
+Month pregnancy ended
+Year pregnancy ended
+CMC pregnancy ended
+Completeness of last termination information
+Months when pregnancy ended
+Other such pregnancies
+Index last child prior to maternity-health (calendar)
+Birth between last and interview
+Births in last three years
+Pregnancies terminated before calendar beginning
+Month of last termination prior to calendar
+Year of last termination prior to calendar
+CMC termination ended prior to calendar
+Completeness of last termination date prior to calendar
+Knowledge of any method
+Ever used anything or tried to delay or avoid getting pregnant
+Type of method
+Type of method
+Type of method
+Type of method
+Type of method
+Type of method
+Type of method
+Type of method
+Type of method
+Type of method
+Type of method
+Type of method
+Type of method
+Type of method
+Type of method
+Type of method
+Type of method
+Type of method
+Type of method
+Type of method
+Knows method
+Knows method
+Knows method
+Knows method
+Knows method
+Knows method
+Knows method
+Knows method
+Knows method
+Knows method
+Knows method
+Knows method
+Knows method
+Knows method
+Knows method
+Knows method
+Knows method
+Knows method
+Knows method
+Knows method
+Method currently used
+Method currently used
+Method currently used
+Method currently used
+Method currently used
+Method currently used
+Method currently used
+Method currently used
+Method currently used
+Method currently used
+Method currently used
+Method currently used
+Method currently used
+Method currently used
+Method currently used
+Method currently used
+Living children at first use
+Children at first use (grouped)
+Current contraceptive method
+Current use by method type
+Month of start of use of method
+Year of start of use of method
+Date of start of use of method (CMC)
+Completeness of information
+Years since sterilization
+Age at sterilization
+Marital duration at sterilization
+Parity at sterilization
+Last source for current users
+Last source for users by type
+Months of use of current method
+Last method discontinued in last 5 years
+Reason of last discontinuation
+Pattern of use
+Intention to use
+Contraceptive use and intention
+Wanted last child
+Heard family planning on radio last few months
+Heard family planning on TV last few months
+Heard family planning in newspaper/magazine last few months
+Source of family planning for non-users: Govt. / Municipal Hospital
+Source of family planning for non-users: Public AYUSH
+Source of family planning for non-users: Public: Govt. Dispensary
+Source of family planning for non-users: Public: UHC / UHP / UFWC
+Source of family planning for non-users: Public: CHC / Rural Hospital / Block PHC
+Source of family planning for non-users: Public: PHC / Additional PHC
+Source of family planning for non-users: Public: Sub-Centre / ANM
+Source of family planning for non-users: Public: Govt. Mobile Clinic
+Source of family planning for non-users: Public: camp
+Source of family planning for non-users: private hospital/clinic
+Source of family planning for non-users: pharmacy
+Source of family planning for non-users: private doctor
+Source of family planning for non-users: Private: Mobile Clinic
+Source of family planning for non-users: Private AYUSH
+Source of family planning for non-users: Private: Traditional Healer
+Source of family planning for non-users: Private: DAI (TBA)
+Source of family planning for non-users: Other Private Health
+Source of family planning for non-users: Shop / Friend / Relative
+Source of family planning for non-users: Public: Anganwadi / ICDS Centre
+Source of family planning for non-users: Public: ASHA
+Source of family planning for non-users: Public: Other Community-Based Worker
+Source of family planning for non-users: Other Public Health sector
+Source of family planning for non-users: NGO or Trust Hospital / Clinic
+Source of family planning for non-users: other
+Source of family planning for non-users: no source
+Source of family planning for non-users: any source
+Told sterilization would mean no more children
+Told about side effects
+Told about side effects by health or family planning worker
+Told how to deal with side effects
+Told about other family planning methods
+Told about other family planning methods by health or family planning worker
+Reason not using: not married
+Reason not using: not having sex
+Reason not using: infrequent sex
+Reason not using: menopausal/hysterectomy  (see V3A08W and V3A08AA)
+Reason not using: subfecund/infecund
+Reason not using: postpartum amenorrheic
+Reason not using: breastfeeding
+Reason not using: fatalistic
+Reason not using: respondent opposed
+Reason not using: husband/partner opposed
+Reason not using: others opposed
+Reason not using: religious prohibition
+Reason not using: knows no method
+Reason not using: knows no source
+Reason not using: fear of side effects/health concerns
+Reason not using: lack of access/too far
+Reason not using: costs too much
+Reason not using: inconvenient to use
+Reason not using: interferes with body's processes
+Reason not using: don't like existing method
+Reason not using: hysterectomy
+Reason not using: menopausal
+Reason not using: other
+Reason not using: don't know
+Index to Birth History
+Index to Birth History
+Index to Birth History
+Index to Birth History
+Number of tetanus injections before birth
+Number of tetanus injections before pregnancy
+Years ago received last tetanus injection before pregnancy
+Last tetanus injection before pregnancy (CMC)
+Prenatal: doctor
+Prenatal: ANM/nurse/midwife/LHV
+Prenatal: DAI/traditional birth attendant
+Prenatal: community/village health worker
+Prenatal: anganwadi/ICDS worker
+Prenatal: ASHA
+Prenatal: other
+Prenatal: no one
+Assistance: doctor
+Assistance: doctor
+Assistance: doctor
+Assistance: doctor
+Assistance: ANM/nurse/midwife/LHV
+Assistance: ANM/nurse/midwife/LHV
+Assistance: ANM/nurse/midwife/LHV
+Assistance: ANM/nurse/midwife/LHV
+Assistance: other health professional
+Assistance: other health professional
+Assistance: other health professional
+Assistance: other health professional
+Assistance: DAI/traditional birth attendant
+Assistance: DAI/traditional birth attendant
+Assistance: DAI/traditional birth attendant
+Assistance: DAI/traditional birth attendant
+Assistance: friend / relative
+Assistance: friend / relative
+Assistance: friend / relative
+Assistance: friend / relative
+Assistance: other
+Assistance: other
+Assistance: other
+Assistance: other
+Assistance: no one
+Assistance: no one
+Assistance: no one
+Assistance: no one
+Duration of breastfeeding
+Duration of breastfeeding
+Duration of breastfeeding
+Months of breastfeeding
+Months of breastfeeding
+Months of breastfeeding
+Duration of amenorrhea
+Duration of amenorrhea
+Duration of amenorrhea
+Duration of amenorrhea
+Months of amenorrhea
+Months of amenorrhea
+Months of amenorrhea
+Months of amenorrhea
+Duration of abstinence
+Duration of abstinence
+Duration of abstinence
+Duration of abstinence
+Months of abstinence
+Months of abstinence
+Months of abstinence
+Months of abstinence
+Wanted pregnancy when became pregnant
+Wanted pregnancy when became pregnant
+Wanted pregnancy when became pregnant
+Wanted pregnancy when became pregnant
+Desired time would have waited
+Desired time would have waited
+Desired time would have waited
+Timing of 1st antenatal check (months)
+Number of antenatal visits during pregnancy
+Place of delivery
+Place of delivery
+Place of delivery
+Place of delivery
+Delivery by caesarean section
+Delivery by caesarean section
+Delivery by caesarean section
+Delivery by caesarean section
+Timing on decision for caesarean section
+Timing on decision for caesarean section
+Timing on decision for caesarean section
+Size of child at birth
+Size of child at birth
+Size of child at birth
+Size of child at birth
+Birth weight in kilograms (3 decimals)
+Birth weight in kilograms (3 decimals)
+Birth weight in kilograms (3 decimals)
+Birth weight in kilograms (3 decimals)
+Weight at birth/recall
+Weight at birth/recall
+Weight at birth/recall
+Weight at birth/recall
+Flag for breastfeeding
+Flag for breastfeeding
+Flag for breastfeeding
+Flag for breastfeeding
+Flag for amenorrhea
+Flag for amenorrhea
+Flag for amenorrhea
+Flag for amenorrhea
+Flag for abstinence
+Flag for abstinence
+Flag for abstinence
+Flag for abstinence
+When child put to breast
+Drank from bottle with nipple yesterday/last night
+Drank from bottle with nipple yesterday/last night
+Drank from bottle with nipple yesterday/last night
+Drank from bottle with nipple yesterday/last night
+"Did eat any solid, semi-solid or soft foods yesterday"
+"Did eat any solid, semi-solid or soft foods yesterday"
+"Number of times ate solid, semi-solid or soft food yesterday"
+"Number of times ate solid, semi-solid or soft food yesterday"
+During pregnancy: weighed
+During pregnancy: blood pressure taken
+During pregnancy: urine sample taken
+During pregnancy: blood sample taken
+Told about pregnancy complications
+Told where to go for pregnancy complications
+"During pregnancy, given or bought iron tablets/syrup"
+Days tablets or syrup taken
+"During pregnancy, had difficulty with daylight vision"
+Given child anything other than breast milk
+"First 3 days, given milk (other than breast milk)"
+"First 3 days, given plain water"
+"First 3 days, given sugar/glucose water"
+"First 3 days, given gripe water"
+"First 3 days, given sugar/salt solution"
+"First 3 days, given fruit juice"
+"First 3 days, given infant formula"
+"First 3 days, given tea/infusions"
+"First 3 days, given honey"
+"First 3 days, given JANAM GHUTTI"
+"First 3 days, given other"
+"First 3 days, given nothing"
+Antenatal care: respondent's home
+Antenatal care: other home
+Antenatal care: parents' home
+Antenatal care: Public: Govt./Munic. Hospital
+Antenatal care: Public: Govt. Dispensary
+Antenatal care: Public: UHC/UHP/UFWC
+Antenatal care: Public: CHC/Rural Hospital/Block PHC
+Antenatal care: Public: PHC/Additional PHC
+Antenatal care: Public: Sub-Centre
+Antenatal care: Public: Anganwadi/ICDS Centre
+Antenatal care: Public: Village Clinic by ANM
+Antenatal care: Private: Hospital/Maternity Home/Clinic
+Antenatal care: Other Private Sect. Health Facility
+Antenatal care: Other Public Sect. Health Facility
+Antenatal care: NGO or Trust Hospital/Clinic
+Antenatal care: other
+Drugs for intestinal parasites during pregnancy
+Time spent at place of delivery
+Respondent's health checked before discharge
+How long before discharging respondent health check took place
+Who checked respondent health before discharge
+Reason didn't deliver at health facility: cost too much
+Reason didn't deliver at health facility: facility not open
+Reason didn't deliver at health facility: too far/no transport
+Reason didn't deliver at health facility: don't trust facility/poor service
+Reason didn't deliver at health facility: no female provider
+Reason didn't deliver at health facility: husband/family didn't allow
+Reason didn't deliver at health facility: not necessary
+Reason didn't deliver at health facility: not customary
+Reason didn't deliver at health facility: other
+Respondent's health checked after discharge/delivery at home
+How long after discharge/delivery at home respondent health check took place
+Who checked respondent health after discharge/delivery at home
+Where respondent check after discharge/delivery at home took place
+Baby postnatal check within 2 months
+Time after delivery postnatal check took place
+Person who performed postnatal checkup
+Place baby was first checked
+Child's health checked before discharge
+How long before discharging child health check took place
+Who checked child health before discharge
+Was child put on mother's chest and bare skin after birth
+Was child put on mother's chest and bare skin after birth
+Was child put on mother's chest and bare skin after birth
+Was child put on mother's chest and bare skin after birth
+Last birth a caesarean section
+Currently breastfeeding
+Currently amenorrheic
+Currently abstaining
+Gave child plain water
+Gave child juice
+"Gave child tinned, powdered or fresh milk"
+Gave child baby formula
+"Gave child fortified baby food (cerelac, etc)"
+Gave child soup/clear broth
+Gave child other liquid
+"Gave child any chicken, duck or other birds"
+"Gave child bread, noodles, other made from grains"
+"Gave child potatoes, cassava, or other tubers"
+Gave child eggs
+"Gave child pumpkin, carrots, squash (yellow or orange inside)"
+Gave child any dark green leafy vegetables
+"Gave child mangoes, papayas, other vitamin A fruits"
+Gave child any other fruits
+"Gave child liver, heart, other organs"
+Gave child fish or shellfish
+"Gave child food made from beans, peas, lentils, nuts"
+"Gave child cheese, yogurt, other milk products"
+Gave child other solid-semisolid food
+Gave child other meat
+Gave child yogurt
+Drank from bottle with nipple yesterday/last night
+Heard of oral rehydration
+Entries in pregnancy and postnatal care roster
+Entries in immunization roster
+Entries in child health roster
+Entries in height/weight roster
+Measurer's code
+When child put to breast
+Respondent's weight in kilograms (1 decimal)
+Respondent's height in centimeters (1 decimal)
+Height/Age percentile
+Height/Age standard deviation
+Height/Age percent ref. median
+Weight/Height percent ref. median (DHS)
+Weight/Height percent ref. median (Fog)
+Weight/Height percent ref. median (WHO)
+Weight/Height standard deviation (DHS)
+Body Mass Index
+Rohrer's index
+Result of measurement - height/weight
+Women's age in years (from household questionnaire)
+Under age 18 (from household questionnaire)
+Line number of parent/caretaker
+Read consent statement - hemoglobin
+Hemoglobin level (g/dl - 1 decimal)
+Currently pregnant (from household questionnaire)
+Result of measurement - hemoglobin
+Hemoglobin level adjusted for altitude and smoking (g/dl - 1 decimal)
+Anemia level
+Have mosquito bed net for sleeping (from household questionnaire)
+Children under 5 slept under mosquito bed net last night (household questionnaire)
+Respondent slept under mosquito bed net
+Smokes cigarettes
+Smokes pipe full of tobacco
+Chews tobacco
+Snuffs by nose
+"Smokes cigars, cheroots or cigarillos"
+Smokes water pipe/hookah
+Smokes/uses Gutkha / paan masala with tobacco
+Smokes/uses Khaini
+Smokes/uses Paan with tobacco
+Smokes/uses other
+Does not use cigarettes and tobacco
+Frequency smokes cigarettes
+Number of cigarettes in last 24 hours
+Disposal of youngest child's stools when not using toilet
+Getting medical help for self: getting permission to go
+Getting medical help for self: getting money needed for treatment
+Getting medical help for self: distance to health facility
+Getting medical help for self: having to take transport
+Getting medical help for self: not wanting to go alone
+Getting medical help for self: concern no female health provider
+Getting medical help for self: concern no provider
+Getting medical help for self: concern no drugs available
+Record for Last Birth
+Times gave child powdered/tinned/fresh milk
+Times gave child infant formula
+Times gave child yogurt
+Read consent statement - HIV
+Result of measurement - HIV
+Heard of tuberculosis or TB
+Tuberculosis spread by: air when coughing or sneezing
+Tuberculosis spread by: sharing utensils
+Tuberculosis spread by: touching a person with TB
+Tuberculosis spread by: food
+Tuberculosis spread by: sexual contact
+Tuberculosis spread by: mosquito bites
+Tuberculosis spread by: other
+Tuberculosis spread by: don't know
+Tuberculosis can be cured
+Keep secret when family member gets TB
+Number of injections in last 12 months
+"Syringe and needle from new, unopened package"
+Covered by health insurance
+Health insurance type: Employees State Insurance Scheme (ESIS)
+Health insurance type: Central Government Health Scheme (CGHS)
+Health insurance type: State Health Insurance Scheme
+Health insurance type: Rashtriya Swasthya Bima Yojana
+Health insurance type: Community Health Insurance Programme
+Health insurance type: Other health insurance through employer
+Health insurance type: Medical reimbursement from employer
+Health insurance type: Other privately purchased commercial health insurance
+Health insurance type: other
+Index to birth history
+Index to birth history
+Index to birth history
+Has health card
+Has health card
+Has health card
+Has health card and or other vaccination document
+Has health card and or other vaccination document
+Has health card and or other vaccination document
+Received BCG
+Received BCG
+Received BCG
+BCG day
+BCG day
+BCG day
+BCG month
+BCG month
+BCG month
+BCG year
+BCG year
+BCG year
+Received DPT 1
+Received DPT 1
+Received DPT 1
+DPT 1 day
+DPT 1 day
+DPT 1 day
+DPT 1 month
+DPT 1 month
+DPT 1 month
+DPT 1 year
+DPT 1 year
+DPT 1 year
+Received POLIO 1
+Received POLIO 1
+Received POLIO 1
+POLIO 1 day
+POLIO 1 day
+POLIO 1 day
+POLIO 1 month
+POLIO 1 month
+POLIO 1 month
+POLIO 1 year
+POLIO 1 year
+POLIO 1 year
+Received DPT 2
+Received DPT 2
+Received DPT 2
+DPT 2 day
+DPT 2 day
+DPT 2 day
+DPT 2 month
+DPT 2 month
+DPT 2 month
+DPT 2 year
+DPT 2 year
+DPT 2 year
+Received POLIO 2
+Received POLIO 2
+Received POLIO 2
+POLIO 2 day
+POLIO 2 day
+POLIO 2 day
+POLIO 2 month
+POLIO 2 month
+POLIO 2 month
+POLIO 2 year
+POLIO 2 year
+POLIO 2 year
+Received DPT 3
+Received DPT 3
+Received DPT 3
+DPT 3 day
+DPT 3 day
+DPT 3 day
+DPT 3 month
+DPT 3 month
+DPT 3 month
+DPT 3 year
+DPT 3 year
+DPT 3 year
+Received POLIO 3
+Received POLIO 3
+Received POLIO 3
+POLIO 3 day
+POLIO 3 day
+POLIO 3 day
+POLIO 3 month
+POLIO 3 month
+POLIO 3 month
+POLIO 3 year
+POLIO 3 year
+POLIO 3 year
+Received MEASLES 1
+Received MEASLES 1
+Received MEASLES 1
+MEASLES 1 day
+MEASLES 1 day
+MEASLES 1 day
+MEASLES 1 month
+MEASLES 1 month
+MEASLES 1 month
+MEASLES 1 year
+MEASLES 1 year
+MEASLES 1 year
+Received MEASLES 2
+Received MEASLES 2
+Received MEASLES 2
+MEASLES 2 day
+MEASLES 2 day
+MEASLES 2 month
+MEASLES 2 month
+MEASLES 2 year
+MEASLES 2 year
+Received POLIO 0
+Received POLIO 0
+Received POLIO 0
+POLIO 0 day
+POLIO 0 day
+POLIO 0 day
+POLIO 0 month
+POLIO 0 month
+POLIO 0 month
+POLIO 0 year
+POLIO 0 year
+POLIO 0 year
+Ever had vaccination
+Ever had vaccination
+Ever had vaccination
+Received Vitamin A1 (most recent)
+Received Vitamin A1 (most recent)
+Received Vitamin A1 (most recent)
+Vitamin A1 day
+Vitamin A1 day
+Vitamin A1 month
+Vitamin A1 month
+Vitamin A1 year
+Vitamin A1 year
+Received Vitamin A2 (2nd most recent)
+Received Vitamin A2 (2nd most recent)
+Received Vitamin A2 (2nd most recent)
+Vitamin A2 day
+Vitamin A2 day
+Vitamin A2 month
+Vitamin A2 month
+Vitamin A2 year
+Vitamin A2 year
+Received Hepatitis B at birth
+Received Hepatitis B at birth
+Received Hepatitis B at birth
+Hepatitis B at birth day
+Hepatitis B at birth day
+Hepatitis B at birth month
+Hepatitis B at birth month
+Hepatitis B at birth year
+Hepatitis B at birth year
+Received Pentavalent 1
+Received Pentavalent 1
+Received Pentavalent 1
+Pentavalent 1 day
+Pentavalent 1 day
+Pentavalent 1 day
+Pentavalent 1 month
+Pentavalent 1 month
+Pentavalent 1 month
+Pentavalent 1 year
+Pentavalent 1 year
+Pentavalent 1 year
+Received Pentavalent 2
+Received Pentavalent 2
+Received Pentavalent 2
+Pentavalent 2 day
+Pentavalent 2 day
+Pentavalent 2 day
+Pentavalent 2 month
+Pentavalent 2 month
+Pentavalent 2 month
+Pentavalent 2 year
+Pentavalent 2 year
+Pentavalent 2 year
+Received Pentavalent 3
+Received Pentavalent 3
+Received Pentavalent 3
+Pentavalent 3 day
+Pentavalent 3 day
+Pentavalent 3 day
+Pentavalent 3 month
+Pentavalent 3 month
+Pentavalent 3 month
+Pentavalent 3 year
+Pentavalent 3 year
+Pentavalent 3 year
+Received Rotavirus 1
+Received Rotavirus 1
+Received Rotavirus 1
+Rotavirus 1 day
+Rotavirus 1 day
+Rotavirus 1 month
+Rotavirus 1 month
+Rotavirus 1 year
+Rotavirus 1 year
+Received Rotavirus 2
+Received Rotavirus 2
+Received Rotavirus 2
+Rotavirus 2 day
+Rotavirus 2 day
+Rotavirus 2 month
+Rotavirus 2 month
+Rotavirus 2 year
+Rotavirus 2 year
+Received Rotavirus 3
+Received Rotavirus 3
+Received Rotavirus 3
+Rotavirus 3 day
+Rotavirus 3 day
+Rotavirus 3 month
+Rotavirus 3 month
+Rotavirus 3 year
+Rotavirus 3 year
+Received Hepatitis B 1
+Received Hepatitis B 1
+Received Hepatitis B 1
+Hepatitis B 1 day
+Hepatitis B 1 day
+Hepatitis B 1 day
+Hepatitis B 1 month
+Hepatitis B 1 month
+Hepatitis B 1 month
+Hepatitis B 1 year
+Hepatitis B 1 year
+Hepatitis B 1 year
+Received Hepatitis B 2
+Received Hepatitis B 2
+Received Hepatitis B 2
+Hepatitis B 2 day
+Hepatitis B 2 day
+Hepatitis B 2 day
+Hepatitis B 2 month
+Hepatitis B 2 month
+Hepatitis B 2 month
+Hepatitis B 2 year
+Hepatitis B 2 year
+Hepatitis B 2 year
+Received Hepatitis B 3
+Received Hepatitis B 3
+Received Hepatitis B 3
+Hepatitis B 3 day
+Hepatitis B 3 day
+Hepatitis B 3 day
+Hepatitis B 3 month
+Hepatitis B 3 month
+Hepatitis B 3 month
+Hepatitis B 3 year
+Hepatitis B 3 year
+Hepatitis B 3 year
+Index to birth history
+Index to birth history
+Index to birth history
+Index to birth history
+Had diarrhea recently
+Had diarrhea recently
+Had diarrhea recently
+Had diarrhea recently
+Blood in the stools
+Blood in the stools
+Blood in the stools
+Diarrhea: government hospital
+Diarrhea: government hospital
+Diarrhea: government hospital
+Diarrhea: AYUSH
+Diarrhea: AYUSH
+Diarrhea: AYUSH
+Diarrhea: government dispensary
+Diarrhea: government dispensary
+Diarrhea: government dispensary
+Diarrhea: UHC / UHP / UFWC
+Diarrhea: UHC / UHP / UFWC
+Diarrhea: UHC / UHP / UFWC
+Diarrhea: CHC / rural hospital / block PHC
+Diarrhea: CHC / rural hospital / block PHC
+Diarrhea: CHC / rural hospital / block PHC
+Diarrhea: PHC / additional PHC
+Diarrhea: PHC / additional PHC
+Diarrhea: PHC / additional PHC
+Diarrhea: Sub-centre / ANM
+Diarrhea: Sub-centre / ANM
+Diarrhea: Sub-centre / ANM
+Diarrhea: Govt. mobile clinic
+Diarrhea: Govt. mobile clinic
+Diarrhea: Govt. mobile clinic
+Diarrhea: other public health sector
+Diarrhea: other public health sector
+Diarrhea: other public health sector
+Diarrhea: private hospital/clinic
+Diarrhea: private hospital/clinic
+Diarrhea: private hospital/clinic
+Diarrhea: private pharmacy
+Diarrhea: private pharmacy
+Diarrhea: private pharmacy
+Diarrhea: private doctor
+Diarrhea: private doctor
+Diarrhea: private doctor
+Diarrhea: private paramedic
+Diarrhea: private paramedic
+Diarrhea: private paramedic
+Diarrhea: private AYUSH
+Diarrhea: private AYUSH
+Diarrhea: private AYUSH
+Diarrhea: other private health
+Diarrhea: other private health
+Diarrhea: other private health
+Diarrhea: shop
+Diarrhea: shop
+Diarrhea: shop
+Diarrhea: friend / relative
+Diarrhea: friend / relative
+Diarrhea: friend / relative
+Diarrhea: NGO or trust hospital / clinic
+Diarrhea: NGO or trust hospital / clinic
+Diarrhea: NGO or trust hospital / clinic
+Diarrhea: public camp
+Diarrhea: public camp
+Diarrhea: public camp
+Diarrhea: public anganwadi / ICDS centre
+Diarrhea: public anganwadi / ICDS centre
+Diarrhea: public anganwadi / ICDS centre
+Diarrhea: Other
+Diarrhea: Other
+Diarrhea: Other
+Diarrhea: no treatment
+Diarrhea: no treatment
+Diarrhea: no treatment
+Diarrhea: medical treatment
+Diarrhea: medical treatment
+Diarrhea: medical treatment
+Given oral rehydration
+Given oral rehydration
+Given oral rehydration
+Given recommended home solution ( gruel )
+Given recommended home solution ( gruel )
+Given recommended home solution ( gruel )
+Given antibiotic pills or syrups
+Given antibiotic pills or syrups
+Given antibiotic pills or syrups
+Given antimotility
+Given antimotility
+Given antimotility
+Given antibiotic injection
+Given antibiotic injection
+Given antibiotic injection
+Given intravenous (IV)
+Given intravenous (IV)
+Given intravenous (IV)
+"Given home remedy, herbal medicine"
+"Given home remedy, herbal medicine"
+"Given home remedy, herbal medicine"
+Given zinc
+Given zinc
+Given zinc
+"Given other (not antibiotic, antimotility, zinc)"
+"Given other (not antibiotic, antimotility, zinc)"
+"Given other (not antibiotic, antimotility, zinc)"
+Given unknown pill or syrup
+Given unknown pill or syrup
+Given unknown pill or syrup
+Given non-antibiotic injection
+Given non-antibiotic injection
+Given non-antibiotic injection
+Given unknown injection
+Given unknown injection
+Given unknown injection
+Given other treatment
+Given other treatment
+Given other treatment
+Given no treatment
+Given no treatment
+Given no treatment
+Received any treatment
+Received any treatment
+Received any treatment
+Had fever in last two weeks
+Had fever in last two weeks
+Had fever in last two weeks
+Had fever in last two weeks
+Had cough in last two weeks
+Had cough in last two weeks
+Had cough in last two weeks
+Had cough in last two weeks
+"Short, rapid breaths"
+"Short, rapid breaths"
+"Short, rapid breaths"
+"Short, rapid breaths"
+Problem in the chest or blocked or running nose
+Problem in the chest or blocked or running nose
+Problem in the chest or blocked or running nose
+Had fever/cough in last 2 weeks: amount offered to drink
+Had fever/cough in last 2 weeks: amount offered to drink
+Had fever/cough in last 2 weeks: amount offered to drink
+Had fever/cough in last 2 weeks: amount offered to eat
+Had fever/cough in last 2 weeks: amount offered to eat
+Had fever/cough in last 2 weeks: amount offered to eat
+Fever/cough: government hospital
+Fever/cough: government hospital
+Fever/cough: government hospital
+Fever/cough: public AYUSH
+Fever/cough: public AYUSH
+Fever/cough: public AYUSH
+Fever/cough: government dispensary
+Fever/cough: government dispensary
+Fever/cough: government dispensary
+Fever/cough: UHC / UHP / UFWC
+Fever/cough: UHC / UHP / UFWC
+Fever/cough: UHC / UHP / UFWC
+Fever/cough: CHC / rural hospital /block PHC
+Fever/cough: CHC / rural hospital /block PHC
+Fever/cough: CHC / rural hospital /block PHC
+Fever/cough: PHC / additional PHC
+Fever/cough: PHC / additional PHC
+Fever/cough: PHC / additional PHC
+Fever/cough: sub-center / ANM
+Fever/cough: sub-center / ANM
+Fever/cough: sub-center / ANM
+Fever/cough: government mobile clinic
+Fever/cough: government mobile clinic
+Fever/cough: government mobile clinic
+Fever/cough: other public sector
+Fever/cough: other public sector
+Fever/cough: other public sector
+Fever/cough: private hospital/ clinic
+Fever/cough: private hospital/ clinic
+Fever/cough: private hospital/ clinic
+Fever/cough: private pharmacy
+Fever/cough: private pharmacy
+Fever/cough: private pharmacy
+Fever/cough: private doctor
+Fever/cough: private doctor
+Fever/cough: private doctor
+Fever/cough: private paramedic
+Fever/cough: private paramedic
+Fever/cough: private paramedic
+Fever/cough: private AYUSH
+Fever/cough: private AYUSH
+Fever/cough: private AYUSH
+Fever/cough: other private health
+Fever/cough: other private health
+Fever/cough: other private health
+Fever/cough: shop
+Fever/cough: shop
+Fever/cough: shop
+Fever/cough: traditional healer
+Fever/cough: traditional healer
+Fever/cough: traditional healer
+Fever/cough: friend / relative
+Fever/cough: friend / relative
+Fever/cough: friend / relative
+Fever/cough: NGO or trust hospital / clinic
+Fever/cough: NGO or trust hospital / clinic
+Fever/cough: NGO or trust hospital / clinic
+Fever/cough: public camp
+Fever/cough: public camp
+Fever/cough: public camp
+Fever/cough: other
+Fever/cough: other
+Fever/cough: other
+Fever/cough: no treatment
+Fever/cough: no treatment
+Fever/cough: no treatment
+Fever/cough: medical treatment
+Fever/cough: medical treatment
+Fever/cough: medical treatment
+Vitamin A in last 6 months
+Vitamin A in last 6 months
+Vitamin A in last 6 months
+Diarrhea in last 2 weeks: amount offered to drink
+Diarrhea in last 2 weeks: amount offered to drink
+Diarrhea in last 2 weeks: amount offered to drink
+Diarrhea in last 2 weeks: amount offered to eat
+Diarrhea in last 2 weeks: amount offered to eat
+Diarrhea in last 2 weeks: amount offered to eat
+"Taking iron pills, sprinkles or syrup"
+"Taking iron pills, sprinkles or syrup"
+"Taking iron pills, sprinkles or syrup"
+Drugs for intestinal parasites in last 6 months
+Drugs for intestinal parasites in last 6 months
+Drugs for intestinal parasites in last 6 months
+Place first sought treatment for diarrhea
+Place first sought treatment for diarrhea
+Place first sought treatment for diarrhea
+Days after diarrhea sought advice or treatment
+Days after diarrhea sought advice or treatment
+Days after diarrhea sought advice or treatment
+Place first sought treatment for fever
+Place first sought treatment for fever
+Place first sought treatment for fever
+Number of days after fever began sought advice or treatment
+Number of days after fever began sought advice or treatment
+Number of days after fever began sought advice or treatment
+Blood taken from child's finger/heel for testing
+Blood taken from child's finger/heel for testing
+Blood taken from child's finger/heel for testing
+Index to Birth History
+Index to Birth History
+Index to Birth History
+Index to Birth History
+Child's age in months
+Child's age in months
+Child's age in months
+Child's age in months
+Child's weight in kilograms (1 decimal)
+Child's weight in kilograms (1 decimal)
+Child's weight in kilograms (1 decimal)
+Child's weight in kilograms (1 decimal)
+Child's height in centimeters (1 decimal)
+Child's height in centimeters (1 decimal)
+Child's height in centimeters (1 decimal)
+Child's height in centimeters (1 decimal)
+Height/Age percentile
+Height/Age percentile
+Height/Age percentile
+Height/Age percentile
+Height/Age standard deviation
+Height/Age standard deviation
+Height/Age standard deviation
+Height/Age standard deviation
+Height/Age percent of ref. median
+Height/Age percent of ref. median
+Height/Age percent of ref. median
+Height/Age percent of ref. median
+Weight/Age percentile
+Weight/Age percentile
+Weight/Age percentile
+Weight/Age percentile
+Weight/Age standard deviation
+Weight/Age standard deviation
+Weight/Age standard deviation
+Weight/Age standard deviation
+Weight/Age percent of ref. median
+Weight/Age percent of ref. median
+Weight/Age percent of ref. median
+Weight/Age percent of ref. median
+Weight/Height percentile
+Weight/Height percentile
+Weight/Height percentile
+Weight/Height percentile
+Weight/Height standard deviation
+Weight/Height standard deviation
+Weight/Height standard deviation
+Weight/Height standard deviation
+Weight/Height percent of ref. median
+Weight/Height percent of ref. median
+Weight/Height percent of ref. median
+Weight/Height percent of ref. median
+Result of measurement - height/weight
+Result of measurement - height/weight
+Result of measurement - height/weight
+Result of measurement - height/weight
+Height: lying or standing
+Height: lying or standing
+Height: lying or standing
+Height: lying or standing
+Day of birth of child
+Day of birth of child
+Day of birth of child
+Day of birth of child
+Date measured (day)
+Date measured (day)
+Date measured (day)
+Date measured (day)
+Date measured (month)
+Date measured (month)
+Date measured (month)
+Date measured (month)
+Date measured (year)
+Date measured (year)
+Date measured (year)
+Date measured (year)
+Line number of parent/caretaker
+Line number of parent/caretaker
+Line number of parent/caretaker
+Line number of parent/caretaker
+Read consent statement - hemoglobin
+Read consent statement - hemoglobin
+Read consent statement - hemoglobin
+Read consent statement - hemoglobin
+Hemoglobin level (g/dl - 1 decimal)
+Hemoglobin level (g/dl - 1 decimal)
+Hemoglobin level (g/dl - 1 decimal)
+Hemoglobin level (g/dl - 1 decimal)
+Result of measurement - hemoglobin
+Result of measurement - hemoglobin
+Result of measurement - hemoglobin
+Result of measurement - hemoglobin
+Hemoglobin level adjusted for altitude (g/dl - 1 decimal)
+Hemoglobin level adjusted for altitude (g/dl - 1 decimal)
+Hemoglobin level adjusted for altitude (g/dl - 1 decimal)
+Hemoglobin level adjusted for altitude (g/dl - 1 decimal)
+Anemia level
+Anemia level
+Anemia level
+Anemia level
+Height/Age standard deviation (new WHO)
+Height/Age standard deviation (new WHO)
+Height/Age standard deviation (new WHO)
+Height/Age standard deviation (new WHO)
+Weight/Age standard deviation (new WHO)
+Weight/Age standard deviation (new WHO)
+Weight/Age standard deviation (new WHO)
+Weight/Age standard deviation (new WHO)
+Weight/Height standard deviation (new WHO)
+Weight/Height standard deviation (new WHO)
+Weight/Height standard deviation (new WHO)
+Weight/Height standard deviation (new WHO)
+BMI standard deviation (new WHO)
+BMI standard deviation (new WHO)
+BMI standard deviation (new WHO)
+BMI standard deviation (new WHO)
+Current marital status
+Currently/formerly/never in union
+Number of unions
+Currently residing with husband/partner
+Number of other wives
+Month of first cohabitation
+Year of first cohabitation
+Date of first cohabitation (CMC)
+Completeness of date information in V509
+Age at first cohabitation
+Years since first cohabitation
+Cohabitation duration (grouped)
+Age at first sex
+Time since last sex
+Time since last sex (in days)
+Time since last sex (in months)
+Flag for V529
+Age at first sex (imputed)
+Flag for V531
+Ever been married or in union
+Recent sexual activity
+Months of abstinence
+Fertility preference
+Preferred waiting time for birth of a/another child
+Preferred waiting time for birth of a/another child (grouped)
+Desire for more children
+Ideal number of children
+Ideal number of children (grouped)
+Time for future birth
+Husband's desire for children
+Exposure
+Unmet need
+Exposure (definition 2)
+Unmet need (definition 2)
+Exposure to need for contraception (definition 3)
+Unmet need for contraception (definition 3)
+Ideal number of boys
+Ideal number of girls
+Ideal number of either sex
+Decision maker for using contraception
+Reason for not having sex: husband has STI
+Reason for not having sex: husband has other women
+"Reason for not having sex: tired, not in mood"
+Husband/partner's education level
+Husband/partner's highest year of education (at level in V701)
+Husband/partner's occupation
+Husband/partner worked in last 7 days/12 months
+Husband/partner's occupation (grouped)
+Respondent currently working
+"Respondent has a job, but currently absent"
+Husband/partner's total number of years of education
+Respondent's occupation
+Respondent's occupation (grouped)
+"Respondent works for family, others, self"
+Husband/partner's educational attainment
+Husband/partner's age
+Respondent worked in last 12 months
+Respondent employed all year/seasonal
+Person who usually decides how to spend respondent's earnings
+Type of earnings from respondent's work
+Person who usually decides on respondent's health care
+Person who usually decides on large household purchases
+Person who usually decides on visits to family or relatives
+Person who usually decides what to do with money husband earns
+Beating justified if wife goes out without telling husband
+Beating justified if wife neglects the children
+Beating justified if wife argues with husband
+Beating justified if wife refuses to have sex with husband
+Beating justified if wife burns the food
+Owns a house alone or jointly
+Owns land alone or jointly
+Respondent earns more than husband/partner
+Ever heard of a Sexually Transmitted Infection (STI)
+Ever heard of AIDS
+Reduce risk of getting HIV: always use condoms during sex
+"Reduce risk of getting HIV: have 1 sex partner only, who has no other partners"
+Can get HIV from mosquito bites
+Can get HIV by sharing food with person who has AIDS
+A healthy looking person can have HIV
+Condom used during last sex with most recent partner
+Condom used during last sex with 2nd to most recent partner
+Source for condoms: government hospital
+Source for condoms: public AYUSH
+Source for condoms: government dispensary
+Source for condoms: UHC / UHP/ UFWS
+Source for condoms: CHC / rural hospital / block phc
+Source for condoms: PHC / additional PHC
+Source for condoms: sub-center / ANM
+Source for condoms: government mobile clinic
+Source for condoms: other public health
+Source for condoms: private hospital/clinic
+Source for condoms: pharmacy / drugstore
+Source for condoms: private mobile clinic
+Source for condoms: private AYUSH
+Source for condoms: private traditional healer
+Source for condoms: private paramedic
+Source for condoms: private DAI ( TBA )
+Source for condoms: other private health
+Source for condoms: ration shop
+Source for condoms: other shop
+Source for condoms: vending machine
+Source for condoms: NGO or Trust hospital / clinic
+Source for condoms: other
+Don't know any source for condoms
+Had any STI in last 12 months
+Had genital sore/ulcer in last 12 months
+Had genital discharge in last 12 months
+"Number of sex partners, excluding spouse, in last 12 months"
+"Number of sex partners, including spouse, in last 12 months"
+Relationship with most recent sex partner
+Relationship with 2nd to most recent sex partner
+Can get a condom
+Sought advice/treatment for last STI infection
+Sought STI advice/treatment from: government hospital
+Sought STI advice/treatment from: public AYUSH
+Sought STI advice/treatment from: government health center
+Sought STI advice/treatment from: public stand-alone ICTC
+Sought STI advice/treatment from: public family planning clinic
+Sought STI advice/treatment from: public mobile clinic
+Sought STI advice/treatment from: public fieldworker
+Sought STI advice/treatment from: public school based clinic
+Sought STI advice/treatment from: other public sector
+Sought STI advice/treatment from: private hospital/clinic/doctor
+Sought STI advice/treatment from: private AYUSH
+Sought STI advice/treatment from: private stand-alone ICTC
+Sought STI advice/treatment from: private pharmacy
+Sought STI advice/treatment from: private mobile clinic
+Sought STI advice/treatment from: private fieldworker
+Sought STI advice/treatment from: private school based clinic
+Sought STI advice/treatment from: other private health
+Sought STI advice/treatment from: home
+Sought STI advice/treatment from: correctional facility
+Sought STI advice/treatment from: NGO or Trust hospital / clinic
+Sought STI advice/treatment from: other
+HIV transmitted during pregnancy
+HIV transmitted during delivery
+HIV transmitted by breastfeeding
+Would want HIV infection in family to remain secret
+Willing to care for relative with AIDS
+"A female teacher infected with HIV, but is not sick, should be allowed to continue teaching"
+Children should be taught about condoms to avoid AIDS
+Ever been tested for HIV
+Know a place to get HIV test
+Place for HIV test: government hospital
+Place for HIV test: government health center
+Place for HIV test: stand-alone ICTC
+Place for HIV test: family planning clinic
+Place for HIV test: mobile clinic
+Place for HIV test: fieldworker
+Place for HIV test: school based clinic
+Place for HIV test: other public health sector
+Place for HIV test: private hospital/clinic/doctor
+Place for HIV test: stand-alone ICTC
+Place for HIV test: pharmacy
+Place for HIV test: mobile clinic
+Place for HIV test: fieldworker
+Place for HIV test: school based clinic
+Place for HIV test: other private health sector
+Place for HIV test: home
+Place for HIV test: correctional facility
+Place for HIV test: NGO or Trust hospital / clinic
+Place for HIV test: other
+Heard about other STIs
+Condom used at first sex
+"Most recent sex partner younger, the same age or older"
+Drugs to avoid HIV transmission to baby during pregnancy
+Would buy vegetables from vendor with HIV
+Last time tested for HIV
+Months ago most recent HIV test
+Received result from last HIV test
+Place where last HIV test was taken
+Time since last sex with 2nd to most recent partner
+Used condom every time had sex with most recent partner in last 12 months
+Used condom every time had sex with 2nd to most recent partner in last 12 months
+Age of most recent partner
+Total lifetime number of sex partners
+Heard of drugs to help HIV infected people live longer
+During antenatal visit talked about: HIV transmitted mother to child
+During antenatal visit talked about: things to do to prevent getting HIV
+During antenatal visit talked about: getting tested for HIV
+Offered HIV test as part of antenatal visit
+Offered HIV test between the time went for delivery and before baby was born
+Tested for HIV as part of antenatal visit
+Tested for HIV between the time went for delivery and before baby was born
+Got results of HIV test as part of antenatal visit
+Got results of HIV test when tested before baby was born
+Place were HIV test was taken as part of antenatal visit
+Tested for HIV since antenatal visit test
+How long ago first had sex with most recent partner
+How long ago first had sex with 2nd most recent partner
+Times in last 12 months had sex with most recent partner
+Times in last 12 months had sex with 2nd most recent partner
+Received counseling after tested for AIDS during antenatal care
+Time interview started (hhmm - 24 hour clock)
+Time interview ended (hhmm - 24 hour clock)
+Length of interview in minutes
+Number of visits
+Interviewer identification
+Presence of children < 10 for 'Wife beating justified' questions
+Presence of husband for 'Wife beating justified' questions
+Presence of other males for 'Wife beating justified' questions
+Presence of other females for 'Wife beating justified' questions
+Presence of children < 10 during sexual activity section
+Presence of male adults during sexual activity section
+Presence of female adults during sexual activity section
+Calendar column number
+Calendar column number
+Calendar column number
+Calendar column number
+Calendar
+Calendar
+Calendar
+Calendar
+Index to Birth History
+Index to Birth History
+Index to Birth History
+Index to Birth History
+Type of mosquito bed net(s) child slept under last night
+Type of mosquito bed net(s) child slept under last night
+Type of mosquito bed net(s) child slept under last night
+Type of mosquito bed net(s) child slept under last night
+Fansidar taken for fever
+Fansidar taken for fever
+Fansidar taken for fever
+Chloroquine taken for fever
+Chloroquine taken for fever
+Chloroquine taken for fever
+Quinine taken for fever
+Quinine taken for fever
+Quinine taken for fever
+Combination with artemisinin taken for fever
+Combination with artemisinin taken for fever
+Combination with artemisinin taken for fever
+Primaquine taken for fever
+Primaquine taken for fever
+Primaquine taken for fever
+Unknown anti-malarial taken for fever
+Unknown anti-malarial taken for fever
+Unknown anti-malarial taken for fever
+Other antimalarial taken for fever
+Other antimalarial taken for fever
+Other antimalarial taken for fever
+Aspirin taken for fever
+Aspirin taken for fever
+Aspirin taken for fever
+Acetaminophen/paracetamol/panadol taken for fever
+Acetaminophen/paracetamol/panadol taken for fever
+Acetaminophen/paracetamol/panadol taken for fever
+Ibuprofen taken for fever
+Ibuprofen taken for fever
+Ibuprofen taken for fever
+Antibiotic taken for fever
+Antibiotic taken for fever
+Antibiotic taken for fever
+Other taken for fever
+Other taken for fever
+Other taken for fever
+Nothing taken and didn't seek treatment for fever/cough
+Nothing taken and didn't seek treatment for fever/cough
+Nothing taken and didn't seek treatment for fever/cough
+Don't know if or what was taken for fever
+Don't know if or what was taken for fever
+Don't know if or what was taken for fever
+Timing of start of fansidar
+Timing of start of fansidar
+Timing of start of fansidar
+Timing of start of chloroquine
+Timing of start of chloroquine
+Timing of start of chloroquine
+Timing of start of quinine
+Timing of start of quinine
+Timing of start of combination with artemisinin
+Timing of start of combination with artemisinin
+Timing of start of combination with artemisinin
+Timing of start of primaquine use
+Timing of start of primaquine use
+Timing of start of primaquine use
+Timing of start of unknown anitmalarial use
+Timing of start of unknown anitmalarial use
+Timing of start of unknown anitmalarial use
+Timing of start of other anti-malarial use
+Timing of start of other anti-malarial use
+Weight for Domestic Violence (6 decimals)
+Husband/partner jealous if respondent talks with other men
+Husband/partner accuses respondent of unfaithfulness
+Husband/partner does not permit respondent to meet female friends
+Husband/partner tries to limit respondent's contact with family
+Husband/partner insists on knowing where respondent is
+Husband/partner doesn't trust respondent with money
+Number of control issues answered 'Yes'  (D101x = 1)
+Ever been humiliated by husband/partner
+Ever been threatened with harm by husband/partner
+Ever been insulted or made to feel bad by husband/partner
+Experienced any emotional violence (D103x series)
+"Ever been pushed, shook or had something thrown by husband/partner"
+Ever been slapped by husband/partner
+Ever been punched with fist or hit by something harmful by husband/partner
+Ever been kicked or dragged by husband/partner
+Ever been strangled or burnt by husband/partner
+Ever been threatened with knife/gun or other weapon by husband/partner
+Ever been physically forced into unwanted sex by husband/partner
+Ever been forced into other unwanted sexual acts by husband/partner
+Ever had arm twisted or hair pulled by husband/partner
+Ever been physically forced to perform sexual acts respondent didn't want to
+"Experienced any less severe violence (D105A-C,J) by husband/partner"
+Experienced any severe violence (D105D-F) by husband/partner
+"Experienced any sexual violence (D105H-I,K) by husband/partner"
+Timing of first event (from D105 series) in years after marriage
+Ever had bruises because of husband/partner's actions
+"Ever had eye injuries, sprains, dislocations or burns because of husband/partner's actions"
+"Ever had wounds, broken bones, broken teeth or other serious injury because of husband/partner's actions"
+Ever had severe burns
+Experienced any of listed husband/partner's actions (D110x series)
+Respondent ever physically hurt husband/partner when he was not hurting her
+Frequency of physically hurting husband/partner in last 12 months
+Husband/partner drinks alcohol
+Frequency of husband/partner being drunk
+Mother: Person who has ever physically hurt respondent
+Father: Person who has ever physically hurt respondent
+Daughter/Son: Person who has ever physically hurt respondent
+Sister/brother: Person who has ever physically hurt respondent
+Other relative: Person who has ever physically hurt respondent
+Current boyfriend: Person who has ever physically hurt respondent
+Former boyfriend: Person who has ever physically hurt respondent
+Mother-in-law: Person who has ever physically hurt respondent
+Father-in-law: Person who has ever physically hurt respondent
+Other in-law: Person who has ever physically hurt respondent
+Teacher: Person who has ever physically hurt respondent
+Employer: Person who has ever physically hurt respondent
+Other: Person who has ever physically hurt respondent
+No person other than husband/partner ever physically hurt respondent
+Police: Person who has ever physically hurt respondent
+Frequency of being hit in last 12 months by other than husband/partner
+Husband/partner: Person who hurt respondent during a pregnancy
+Father/step-father: Person who hurt respondent during a pregnancy
+Sister/brother: Person who hurt respondent during a pregnancy
+Other relative: Person who hurt respondent during a pregnancy
+Former husband/partner: Person who hurt respondent during a pregnancy
+Current boyfriend: Person who hurt respondent during a pregnancy
+Other in-law: Person who hurt respondent during a pregnancy
+Teacher: Person who hurt respondent during a pregnancy
+Employer: Person who hurt respondent during a pregnancy
+Other: Person who hurt respondent during a pregnancy
+Respondent was not hurt by anyone during a pregnancy
+Stranger: Person who hurt respondent during a pregnancy
+Friend: Person who hurt respondent during a pregnancy
+Police: Person who hurt respondent during a pregnancy
+Religious leader: Person who hurt respondent during a pregnancy
+Family friend: Person who hurt respondent during a pregnancy
+Own family: Person respondent went to seek help
+Husband/partner family: Person respondent went to seek help
+Current/former husband/partner: Person respondent went to seek help
+Current/former boyfriend: Person respondent went to seek help
+Neighbor: Person respondent went to seek help
+Other: Person respondent went to seek help
+Respondent did not seek help from anyone
+Social service organization: Person respondent went to seek help
+Friend: Person respondent went to seek help
+Police: Person respondent went to seek help
+Religious leader: Person respondent went to seek help
+Lawyer: Person respondent went to seek help
+Doctor: Person respondent went to seek help
+Respondent's father ever beat her mother
+Interview interrupted: husband's presence
+Interview interrupted: other adult male's presence
+Interview interrupted: adult female's presence
+Ever forced to have sex by anyone other than husband/partner in last 12 months
+Ever forced to perform unwanted sexual acts
+Age at first forced sexual act
+Person who forced respondent into first sexual act
+Ever told anyone else about violence
+"Respondent afraid of husband/partner most of the time, sometimes or never"
+"Previous husband: ever hit, slap, kick or physically hurt respondent"
+Previous husband: physically forced to have sex or to perform sexual acts
+"Previous husband: humiliate, threaten to hurt, insult or make feel bad"
+Household selected for the state module
+District
+Survey phase
+Sample weight (6 decimals) (state level)
+Domestic violence weight (6 decimals) (state level)
+Usually go to a cinema hall or theatre to see a movie at least once a month
+"Belong to a scheduled caste, a scheduled tribe, other backward class"
+"Pregnancy end in miscarriage, abortion, or stillbirth"
+Months pregnant when pregnancy ended
+Ultrasound at any time
+Place last termination performed
+Person performed abortion
+What method was used for the abortion?
+What was the main reason for the abortion?
+Complication from abortion
+Sought treatment for the complication
+Place when for treatment
+Reason did not seek treatment: Could Not Afford Treatment
+Reason did not seek treatment: Could Not Afford Transport
+Reason did not seek treatment: Fear Of Stigma By Provider
+Reason did not seek treatment: Fear Of Stigma By Community
+Reason did not seek treatment: Complication Was Minor/Did Not Require Treatment
+Reason did not seek treatment: Problem Resolved Itself
+Reason did not seek treatment: Could Not Get Away From Family Responsibilities
+Reason did not seek treatment: Husband Did Not Give Permission
+Reason did not seek treatment: other
+Had your uterus removed
+Years ago hysterectomy performed
+Place hysterectomy performed
+Reason hysterectomy performed: Excessive Menstrual Bleeding/Pain
+Reason hysterectomy performed: Fibroids/Cysts
+Reason hysterectomy performed: Uterine Disorder (Rupture)
+Reason hysterectomy performed: Cancer
+Reason hysterectomy performed: Uterine Prolapse
+Reason hysterectomy performed: Severe Post-Partum Haemorrhage
+Reason hysterectomy performed: Cervical discharge
+Reason hysterectomy performed: other
+Age at first monthly period
+Protection to prevent bloodstains: Cloth
+Protection to prevent bloodstains: Locally prepared napkins
+Protection to prevent bloodstains: Sanitary napkins
+Protection to prevent bloodstains: Tampons
+Protection to prevent bloodstains: Menstrual cup
+Protection to prevent bloodstains: Nothing
+Protection to prevent bloodstains: other
+Do you take a bath during your menstrual period ?
+Do you usually take a bath in the same bathroom as other household members take a bath?
+Currently in union
+Time period not living with husband
+Month (first) got married
+Year (first) got married
+CMC (first) got married
+Age (first) married
+Related to current husband prior to marriage in any way
+"Type of relationship to current husband, prior to marriage"
+Age at first union (calculated)
+Ever had sexual intercourse
+Have used: Female sterilization
+Have used: Male sterilization
+Have used: IUD/PPIUD
+Have used: Injectables
+Have used: Pill
+Have used: Condom/nirodh
+Have used: Female condom
+Have used: Emergency contraception
+Have used: Diaphragm
+Have used: Foam/jelly
+Have used: Standard Days Method
+Have used: Lactational Amenorrhoea Method (LAM)
+Have used: Rhythm Method
+Have used: Withdrawal
+Have used: other modern method
+Have used: other traditional method
+Times used emergency contraception in last 12 months
+Place acquired emergency contraception: Public: Govt./Municipal Hospital
+Place acquired emergency contraception: Public: AYUSH
+Place acquired emergency contraception: Public: Govt. Dispensary
+Place acquired emergency contraception: Public: UHC/UHP/UFWC
+Place acquired emergency contraception: Public: CHC/Rural Hospital/Block PHC
+Place acquired emergency contraception: Public: PHC/Additional PHC
+Place acquired emergency contraception: Public: Sub-Centre/ANM
+Place acquired emergency contraception: Public: Govt. Mobile Clinic
+Place acquired emergency contraception: Public: Anganwadi/ICDS Centre
+Place acquired emergency contraception: Public: ASHA
+Place acquired emergency contraception: Public: Other Community-Based Worker
+Place acquired emergency contraception: Other Public Health
+Place acquired emergency contraception: NGO or Trust Hospital/Clinic
+Place acquired emergency contraception: Private: Hospital
+Place acquired emergency contraception: Private: Doctor/Clinic
+Place acquired emergency contraception: Private: Mobile Clinic
+Place acquired emergency contraception: Private: Vaidya/Hakim/Homeopath (AYUSH)
+Place acquired emergency contraception: Private: Traditional Healer
+Place acquired emergency contraception: Private: Pharmacy/Drugstore
+Place acquired emergency contraception: Private: DAI (TBA)
+Place acquired emergency contraception: Other Private Health
+Place acquired emergency contraception: Shop
+Place acquired emergency contraception: Friend/Relative
+Place acquired emergency contraception: other
+Place acquired emergency contraception: Public: AYUSH: Ayurveda
+Place acquired emergency contraception: Public: AYUSH: Yoga and naturopathy
+Place acquired emergency contraception: Public: AYUSH: Unani
+Place acquired emergency contraception: Public: AYUSH: Siddha
+Place acquired emergency contraception: Public: AYUSH: Homeopathy
+Place acquired emergency contraception: Public: AYUSH: Sowa Rigpa (TTM)
+Place acquired emergency contraception: Public: AYUSH: Other
+Place acquired emergency contraception: Private: AYUSH: Ayurveda
+Place acquired emergency contraception: Private: AYUSH: Yoga and naturopathy
+Place acquired emergency contraception: Private: AYUSH: Unani
+Place acquired emergency contraception: Private: AYUSH: Siddha
+Place acquired emergency contraception: Private: AYUSH: Homeopathy
+Place acquired emergency contraception: Private: AYUSH: Sowa Rigpa (TTM)
+Place acquired emergency contraception: Private: AYUSH: Other
+Currently using any method
+Rate care received during and immediately after the operation
+"Total paid for the sterilization, including any consultation (in Rupee)"
+Receive compensation for sterilization
+Amount of compensation received for sterilization
+Regret sterilization
+Did you receive incentive for the IUD?
+How much incentive for IUD did you receive?
+Was your IUD/PPIUD inserted within 48 hours following childbirth?
+Last source of FP (public AYUSH)
+Last source of FP (private AYUSH)
+Told by a health worker about any methods of family planning
+Source of FP for non-users: Shop (see V3A00 series)
+Source of FP for non-users: Friend/Relative (see V3A00 series)
+Source of FP for non-users: Public: AYUSH: Ayurveda
+Source of FP for non-users: Public: AYUSH: Yoga and naturopathy
+Source of FP for non-users: Public: AYUSH: Unani
+Source of FP for non-users: Public: AYUSH: Siddha
+Source of FP for non-users: Public: AYUSH: Homeopathy
+Source of FP for non-users: Public: AYUSH: Sowa Rigpa (TTM)
+Source of FP for non-users: Public: AYUSH: Other
+Source of FP for non-users: Private: AYUSH: Ayurveda
+Source of FP for non-users: Private: AYUSH: Yoga and naturopathy
+Source of FP for non-users: Private: AYUSH: Unani
+Source of FP for non-users: Private: AYUSH: Siddha
+Source of FP for non-users: Private: AYUSH: Homeopathy
+Source of FP for non-users: Private: AYUSH: Sowa Rigpa (TTM)
+Source of FP for non-users: Private: AYUSH: Other
+Met with an ANM or LHV in last 3 months
+Times met with ANM or LHV at home in last 3 months
+Times met with ANM or LHV at anganwadi centre in last 3 months
+Times met with ANM or LHV at health facility or camp in last 3 months
+Times met with ANM or LHV elsewhere in last 3 months
+"Met with an anganwadi worker, ASHA or other community health worker in last 3 months"
+Person met: Anganwadi worker
+Person met: ASHA
+Person met: MPW
+Person met: other
+Times met this person at home in last 3 months
+Times met this person at anganwadi centre in last 3 months
+Times met this person at health facility or camp in last 3 months
+Times met this person elsewhere in last 3 months
+Services/matters talked about in last 3 months: Family Planning
+Services/matters talked about in last 3 months: Immunization
+Services/matters talked about in last 3 months: Antenatal Care
+Services/matters talked about in last 3 months: Delivery Care
+Services/matters talked about in last 3 months: Birth Preparedness
+Services/matters talked about in last 3 months: Complication Readiness
+Services/matters talked about in last 3 months: Postnatal Care
+Services/matters talked about in last 3 months: Disease Prevention
+Services/matters talked about in last 3 months: Medical Treatment For Self
+Services/matters talked about in last 3 months: Treatment For Sick Child
+Services/matters talked about in last 3 months: Treatment For Other Person
+Services/matters talked about in last 3 months: Malaria Control
+Services/matters talked about in last 3 months: Supplementary Food
+Services/matters talked about in last 3 months: Growth Monitoring Of Child
+Services/matters talked about in last 3 months: Early Childhood Care
+Services/matters talked about in last 3 months: Pre-School Education
+Services/matters talked about in last 3 months: Nutrition/Health Education
+Services/matters talked about in last 3 months: Family Life Education
+Services/matters talked about in last 3 months: Menstrual Hygiene
+Services/matters talked about in last 3 months: other
+Person met during most recent contact
+Visited a health facility or camp for self or children in last 3 months
+Type of health facility or camp visited for self or children in last 3 months
+What type of health facility did you visit most recently for yourself (or for your children)? public AYUSH
+What type of health facility did you visit most recently for yourself (or for your children)? private AYUSH
+Service went for: Family Planning
+Service went for: Immunization
+Service went for: Antenatal Care
+Service went for: Delivery Care
+Service went for: Postnatal Care
+Service went for: Disease Prevention
+Service went for: Medical Treatment For Self
+Service went for: Treatment For Child
+Service went for: Treatment For Other Person
+Service went for: Growth Monitoring Of Child
+Service went for: Health Check-Up
+Service went for: Medical Termination Of Pregnancy
+Service went for: other
+Heard family planning on wall painting or hoarding
+Heard family planning on INTERNET
+Have you ever had a blood transfusion?
+For how long have you been smoking cigarettes regularly
+Do you currently smoke bidis
+"In the last 24 hours, how many bidis did you smoke"
+For how long have you been smoking bidis regularly
+Currently smokes or uses tobacco besides cigarettes
+Khaini
+Paan with tobacco
+"How often do you use smokeless tobacco: almost every day, about once a week or less than once a week?"
+For how long have you been using smokeless tobacco regularly
+"During the past 12 months, have you ever tried to stop smoking or using tobacco in any other form"
+"In the last 12 months, have you visited a doctor or other health care provider"
+"During any of these visits, were you advised to quit smoking or using tobacco in any other form"
+"In the last 30 days, did someone smoke in your home or anywhere else when you were present"
+Do you drink alcohol
+"How often do you drink alcohol: almost every day, about once a week or less than once a week"
+Type of alcohol usually consumed: Tadi madi
+Type of alcohol usually consumed: country liquor
+Type of alcohol usually consumed: beer
+Type of alcohol usually consumed: wine
+Type of alcohol usually consumed: hard liquor
+Type of alcohol usually consumed: other
+For how long have you been drinking alcohol regularly
+Currently has diabetes
+Has sought treatment for diabetes
+Currently has hypertension
+Has sought treatment for hypertension
+Currently has a chronic respiratory disease including asthma
+Has sought treatment for a chronic respiratory disease including asthma
+Currently has thyroid disorder
+Has sought treatment for thyroid disorder
+Currently has heart disease
+Has sought treatment for heart disease
+Currently has cancer
+Has sought treatment for cancer
+Currently has chronic kidney disorder
+Has sought treatment for chronic kidney disorder
+Frequency takes milk or curd
+Frequency eats pulses or beans
+Frequency eats dark green leafy vegetable
+Frequency eats fruits
+Frequency eats eggs
+Frequency eats fish
+Frequency eats chicken or meat
+Frequency eats fried food
+Frequency takes aerated drinks
+Source for condoms: Public: Camp
+Source for condoms: Public: Anganwadi / ICDS Centre
+Source for condoms: Public: ASHA
+Source for condoms: Public: Other Community-Based Worker
+Source for condoms: Public: AYUSH: Ayurveda
+Source for condoms: Public: AYUSH: Yoga and naturopathy
+Source for condoms: Public: AYUSH: Unani
+Source for condoms: Public: AYUSH: Siddha
+Source for condoms: Public: AYUSH: Homeopathy
+Source for condoms: Public: AYUSH: Sowa Rigpa (TTM)
+Source for condoms: Public: AYUSH: Other
+Source for condoms: Private: AYUSH: Ayurveda
+Source for condoms: Private: AYUSH: Yoga and naturopathy
+Source for condoms: Private: AYUSH: Unani
+Source for condoms: Private: AYUSH: Siddha
+Source for condoms: Private: AYUSH: Homeopathy
+Source for condoms: Private: AYUSH: Sowa Rigpa (TTM)
+Source for condoms: Private: AYUSH: Other
+From where did you obtain the condom last time?
+"In the last 12 months, has your husband been away from home for one month or more at a time"
+"In the last 12 months, has your husband been away from home for six months or more at a time"
+"In the last 12 months, have you been away from home other than parental/in-laws home for six months or more at a time"
+Do you have any money of your own that you alone can decide how to use
+Usually allowed to go to the market
+Usually allowed to go to the health facility
+Usually allowed to go to places outside this village
+Do you have a bank or savings account that you yourself use
+Do you have any mobile phone that you yourself use
+Do you use your mobile phone for any financial transaction?
+Have you ever used the internet?
+Are you able to read text (SMS) messages
+Do you know of any programmes in this area that give loans to women to start or expand a business of their own
+"Have you yourself ever taken a loan, in cash or in kind, from any of these programmes, to start or expand a business"
+Justifies domestic violence: Wife unfaithful
+Justifies domestic violence: Wife disrespect
+"If a wife knows her husband has a sexually transmitted disease, is she justified in asking that they use a condom when they have sex?"
+"If a wife knows her husband has sex with other women, is she justified in refusing to have sex with her husband?"
+Can you say no to your husband if you do not want to have sexual intercourse?
+Source of information about AIDS: Radio
+Source of information about AIDS: Television
+Source of information about AIDS: Cinema
+Source of information about AIDS: Newspapers/magazines
+Source of information about AIDS: Posters/hoardings
+Source of information about AIDS: Exhibition/mela
+Source of information about AIDS: Health workers
+Source of information about AIDS: Adult education programme
+Source of information about AIDS: Religious leaders
+Source of information about AIDS: Political leaders
+Source of information about AIDS: School/teachers
+Source of information about AIDS: Community meetings
+Source of information about AIDS: Husband
+Source of information about AIDS: Friends/relatives
+Source of information about AIDS: Work place
+Source of information about AIDS: INTERNET
+Source of information about AIDS: other
+People can get HIV/AIDS from blood products or blood transfusions
+People can get HIV/AIDS by injecting drugs
+Anything else a person can do to avoid or reduce the chances of getting HIV/AIDS
+Ways to avoid HIV/AIDS: Abstain from sex
+Ways to avoid HIV/AIDS: Use condoms
+Ways to avoid HIV/AIDS: Limit sex to one partner/stay faithful to one partner
+Ways to avoid HIV/AIDS: Limit number of sexual partners
+Ways to avoid HIV/AIDS: Avoid sex with sex workers
+Ways to avoid HIV/AIDS: Avoid sex with persons who have many partners
+Ways to avoid HIV/AIDS: Avoid sex with homosexuals
+Ways to avoid HIV/AIDS: Avoid sex with persons who inject drugs
+Ways to avoid HIV/AIDS: Avoid blood transfusions
+Ways to avoid HIV/AIDS: Use blood only from relatives
+Ways to avoid HIV/AIDS: Avoid injections
+Ways to avoid HIV/AIDS: Use only new/sterilized needles
+Ways to avoid HIV/AIDS: Avoid IV drip
+Ways to avoid HIV/AIDS: Avoid sharing razors/blades
+Ways to avoid HIV/AIDS: Avoid kissing
+Ways to avoid HIV/AIDS: Avoid mosquito bites
+Ways to avoid HIV/AIDS: other
+Ways to avoid HIV/AIDS: Don't know
+Do you think a child with HIV should be allowed to attend school with students who are HIV negative
+Do you fear that you could get HIV if you come into contact with the saliva of a person living with HIV?
+Do you think that people living with HIV should be treated in the same public hospital with patients who are HIV negative
+Do you think that people living with HIV should be allowed to work in the same office with people who are HIV negative
+Sought STI advice/treatment from: Public AYUSH: Ayurveda
+Sought STI advice/treatment from: Public AYUSH: Yoga and naturopathy
+Sought STI advice/treatment from: Public AYUSH: Unani
+Sought STI advice/treatment from: Public AYUSH: Siddha
+Sought STI advice/treatment from: Public AYUSH: Homeopathy
+Sought STI advice/treatment from: Public AYUSH: Sowa Rigpa (TTM)
+Sought STI advice/treatment from: Public AYUSH: Other
+Sought STI advice/treatment from: Private AYUSH: Ayurveda
+Sought STI advice/treatment from: Private AYUSH: Yoga and naturopathy
+Sought STI advice/treatment from: Private AYUSH: Unani
+Sought STI advice/treatment from: Private AYUSH: Siddha
+Sought STI advice/treatment from: Private AYUSH: Homeopathy
+Sought STI advice/treatment from: Private AYUSH: Sowa Rigpa (TTM)
+Sought STI advice/treatment from: Private AYUSH: Other
+30 minutes prior to BP measure: eaten
+"30 minutes prior to BP measure: had coffee, tea"
+30 minutes prior to BP measure: smoked any tobacco product
+30 minutes prior to BP measure: use any other type of tobacco
+Arm circumference
+Blood pressure monitor cuff size
+Time of first BP reading: (hhmm - 24 hour clock)
+First SYSTOLIC reading
+First DIASTOLIC reading
+Blood pressure ever been checked previously
+Told had high BP on two or more occasions by doctor or other health professional
+Currently taking a prescribed medicine to lower BP
+Time of second BP reading: (hhmm - 24 hour clock)
+Second SYSTOLIC reading
+Second DIASTOLIC reading
+Time of third BP reading: (hhmm - 24 hour clock)
+Third SYSTOLIC reading
+Third DIASTOLIC reading
+Time since last ate
+"Time since last drank, something other than plain water"
+Blood glucose ever been checked
+Told high blood glucose on two or more occations by doctor or other health professionals
+Currently taking a prescribed medicine to lower blood glucose
+Time of blood glucose reading: (hhmm - 24 hour clock)
+Glucose level
+Ever undergone a screening test for cervical cancer
+Ever undergone a breast examination for breast cancer
+Ever undergone an oral cavity examination for oral cancer
+Waist curcumference
+Hip curcumference
+Wealth index within state
+Wealth index factor score (5 decimals) within state
+Wealth index within state - urban
+Wealth index factor score (5 decimals) within state - urban
+Wealth index within state - rural
+Wealth index factor score (5 decimals) withing state - rural
+Index to Birth History
+Index to Birth History
+Index to Birth History
+Index to Birth History
+Index to Birth History
+Index to Birth History
+Index to Birth History
+Index to Birth History
+Index to Birth History
+Index to Birth History
+Pregnancy duration
+Pregnancy duration
+Pregnancy duration
+Pregnancy duration
+Ultrasound test
+Ultrasound test
+Ultrasound test
+Ultrasound test
+Index to Birth History
+Index to Birth History
+Index to Birth History
+Index to Birth History
+How many months pregnant were you when you came to know about the pregnancy?
+Did you use a pregnancy testing kit to confirm this pregnancy?
+Was this pregnancy registered?
+How many months pregnant were you when you registered?
+With whom did you register?
+Did you receive a Mother and Child Protection Card after  registration?
+Received antenatal care for pregnancy
+Abdomen examined
+Told about pregnancy complication: vaginal bleeding
+Told about pregnancy complication: convulsions
+Told about pregnancy complication: prolonged labour
+Told about pregnancy complication: severe abdominal pain
+Told about pregnancy complication: high blood pressure
+Was (NAME'S) father present during (any of) your antenatal visits?
+"During this pregnancy, did you use a mosquito net regularly, sometimes or never?"
+"During this pregnancy, did you  have convulsions not from fever?"
+"During this pregnancy, did you  have swelling of the legs, body or face?"
+Did you receive any supplementary nutrition from the anganwadi centre during this pregnancy?
+"During this pregnancy, were you  always able to get the supplementary nutrition from the anganwadi centre?"
+"During the last three months of this pregnancy, did you meet with an ANM, Lady Health Visitor, ASHA, anganwadi worker, or other community health worker?"
+Where did you meet this/these person(s)?
+Did you receive advice on the following at least once about the importance of institutional delivery?
+Did you receive advice on the following at least once about cord care?
+Did you receive advice on the following at least once about breastfeeding?
+Did you receive advice on the following at least once about keeping the baby warm?
+Did you receive advice on the following at least once about family planning?
+"During delivery, did you experience a breech presentation?"
+"During delivery, did you experience prolonged labour?"
+"During delivery, did you experience excessive bleeding?"
+Transport used by respondent to go to health facility for delivery
+Person who arranged transport: Doctor
+Person who arranged transport: ANM
+Person who arranged transport: Health Worker
+Person who arranged transport: Anganwadi Worker
+Person who arranged transport: ASHA
+Person who arranged transport: PRI Member
+Person who arranged transport: NGO
+Person who arranged transport: CBO
+Person who arranged transport: Husband
+Person who arranged transport: Mother-In-Law
+Person who arranged transport: Mother
+Person who arranged transport: Relatives/Friends
+Person who arranged transport: Self
+Person who arranged transport: other
+Respondent's out-of-pocket delivery cost: transportation
+Respondent's out-of-pocket delivery cost: hospital stay
+Respondent's out-of-pocket delivery cost: tests
+Respondent's out-of-pocket delivery cost: medicines
+Respondent's out-of-pocket delivery cost: other
+Total respondent's out-of-pocket delivery cost
+Manner out of pocket cost met: Bank Account/Savings
+Manner out of pocket cost met: Borrowed From Friends
+Manner out of pocket cost met: Selling Property
+Manner out of pocket cost met: Selling Jewellery
+Manner out of pocket cost met: Insurance
+Manner out of pocket cost met: other
+Receive financial assistance for delivery care
+Source of assistance: Janani Suraksha Yojana (JSY)
+Source of assistance: Other Govt. Schemes
+Source of assistance: other
+Number of days after delivery received JSY financial assistance
+Total JSY amount received
+"Immediately after the birth, child was put on your chest?"
+"Immediately after the birth, child was put on your chest?"
+"Immediately after the birth, child was put on your chest?"
+"Immediately after the birth, child was put on your chest?"
+Was child's bare skin touching your bare skin?
+Was child's bare skin touching your bare skin?
+Was child's bare skin touching your bare skin?
+Was child's bare skin touching your bare skin?
+Postnatal check on baby before discharge
+How long after delivery did the first check on baby take place?
+Who checked on baby's health at that time
+Checkup on respondent after discharge from place of delivery
+How long after delivery did the first check take place?
+Who checked on respondent's health at that time
+Where did this first check take place?
+Checkup on baby after discharge from place of delivery
+How long after delivery did the first check on baby take place?
+Who checked on baby's health at that time
+Where did this first check take place?
+Checkup on respondent in two months after discharge from place of delivery
+Disposable delivery kit used
+Baby immediately wiped dry and wrapped without being bathed
+Clean blade used to cut cord
+How many checkups were done in the first 10 days after delivery?
+"In the first two months after delivery, did you have:Massive vaginal bleeding?"
+"In the first two months after delivery, did you have: Very high fever?"
+During first two days healthcare provider examined the cord
+During first two days healthcare provider measured temperature
+During first two days healthcare provider counseled on danger signs for newborns
+During first two days healthcare provider counseled on breastfeeding
+During first two days healthcare provider observed breastfeeding
+Index to Birth History
+Index to Birth History
+Index to Birth History
+Received flPV 1
+Received flPV 1
+Received flPV 1
+flPV 1 day
+flPV 1 day
+flPV 1 day
+flPV 1 month
+flPV 1 month
+flPV 1 month
+flPV 1 year
+flPV 1 year
+flPV 1 year
+Received flPV 2
+Received flPV 2
+Received flPV 2
+flPV 2 day
+flPV 2 day
+flPV 2 day
+flPV 2 month
+flPV 2 month
+flPV 2 month
+flPV 2 year
+flPV 2 year
+flPV 2 year
+Received JE 1
+Received JE 1
+Received JE 1
+JE 1 day
+JE 1 day
+JE 1 day
+JE 1 month
+JE 1 month
+JE 1 month
+JE 1 year
+JE 1 year
+JE 1 year
+Received JE 2
+Received JE 2
+Received JE 2
+JE 2 day
+JE 2 day
+JE 2 day
+JE 2 month
+JE 2 month
+JE 2 month
+JE 2 year
+JE 2 year
+JE 2 year
+MCV 1 day
+MCV 1 day
+MCV 1 day
+MCV 1 month
+MCV 1 month
+MCV 1 month
+MCV 1 year
+MCV 1 year
+MCV 1 year
+MCV 2 day
+MCV 2 day
+MCV 2 day
+MCV 2 month
+MCV 2 month
+MCV 2 month
+MCV 2 year
+MCV 2 year
+MCV 2 year
+DPT 1 booster
+DPT 1 booster
+DPT 1 booster
+DPT 1 booster day
+DPT 1 booster day
+DPT 1 booster month
+DPT 1 booster month
+DPT 1 booster year
+DPT 1 booster year
+Number of MMR vaccines
+Number of MMR vaccines
+DPT1 booster vaccination
+DPT1 booster vaccination
+Where receive most of his/her vaccinations?
+Where receive most of his/her vaccinations?
+Where receive most of his/her vaccinations?
+Where receive most of his/her vaccinations? public AYUSH
+Index to Birth History
+Index to Birth History
+Index to Birth History
+Index to Birth History
+Diarrhea: public ASHA
+Diarrhea: public ASHA
+Diarrhea: public ASHA
+Diarrhea: Public AYUSH: Ayurveda
+Diarrhea: Public AYUSH: Ayurveda
+Diarrhea: Public AYUSH: Ayurveda
+Diarrhea: Public AYUSH: Yoga and naturopathy
+Diarrhea: Public AYUSH: Yoga and naturopathy
+Diarrhea: Public AYUSH: Yoga and naturopathy
+Diarrhea: Public AYUSH: Unani
+Diarrhea: Public AYUSH: Unani
+Diarrhea: Public AYUSH: Unani
+Diarrhea: Public AYUSH: Siddha
+Diarrhea: Public AYUSH: Siddha
+Diarrhea: Public AYUSH: Siddha
+Diarrhea: Public AYUSH: Homeopathy
+Diarrhea: Public AYUSH: Homeopathy
+Diarrhea: Public AYUSH: Homeopathy
+Diarrhea: Public AYUSH: Sowa Rigpa (TTM)
+Diarrhea: Public AYUSH: Sowa Rigpa (TTM)
+Diarrhea: Public AYUSH: Sowa Rigpa (TTM)
+Diarrhea: Public AYUSH: Other
+Diarrhea: Public AYUSH: Other
+Diarrhea: Public AYUSH: Other
+Diarrhea: Private AYUSH: Ayurveda
+Diarrhea: Private AYUSH: Ayurveda
+Diarrhea: Private AYUSH: Ayurveda
+Diarrhea: Private AYUSH: Yoga and naturopathy
+Diarrhea: Private AYUSH: Yoga and naturopathy
+Diarrhea: Private AYUSH: Yoga and naturopathy
+Diarrhea: Private AYUSH: Unani
+Diarrhea: Private AYUSH: Unani
+Diarrhea: Private AYUSH: Unani
+Diarrhea: Private AYUSH: Siddha
+Diarrhea: Private AYUSH: Siddha
+Diarrhea: Private AYUSH: Siddha
+Diarrhea: Private AYUSH: Homeopathy
+Diarrhea: Private AYUSH: Homeopathy
+Diarrhea: Private AYUSH: Homeopathy
+Diarrhea: Private AYUSH: Sowa Rigpa (TTM)
+Diarrhea: Private AYUSH: Sowa Rigpa (TTM)
+Diarrhea: Private AYUSH: Sowa Rigpa (TTM)
+Diarrhea: Private AYUSH: Other
+Diarrhea: Private AYUSH: Other
+Diarrhea: Private AYUSH: Other
+Micronutrient powder
+Micronutrient powder
+Micronutrient powder
+Micronutrient powder
+Anttheraputic foods
+Anttheraputic foods
+Anttheraputic foods
+Anttheraputic foods
+Supplemental foods
+Supplemental foods
+Supplemental foods
+Supplemental foods
+Fever/cough: public Anganwadi / ICDS centre
+Fever/cough: public Anganwadi / ICDS centre
+Fever/cough: public Anganwadi / ICDS centre
+Fever/cough: public ASHA
+Fever/cough: public ASHA
+Fever/cough: public ASHA
+Fever/cough: Public AYUSH: Ayurveda
+Fever/cough: Public AYUSH: Ayurveda
+Fever/cough: Public AYUSH: Ayurveda
+Fever/cough: Public AYUSH: Yoga and naturopathy
+Fever/cough: Public AYUSH: Yoga and naturopathy
+Fever/cough: Public AYUSH: Yoga and naturopathy
+Fever/cough: Public AYUSH: Unani
+Fever/cough: Public AYUSH: Unani
+Fever/cough: Public AYUSH: Unani
+Fever/cough: Public AYUSH: Siddha
+Fever/cough: Public AYUSH: Siddha
+Fever/cough: Public AYUSH: Siddha
+Fever/cough: Public AYUSH: Homeopathy
+Fever/cough: Public AYUSH: Homeopathy
+Fever/cough: Public AYUSH: Homeopathy
+Fever/cough: Public AYUSH: Sowa Rigpa (TTM)
+Fever/cough: Public AYUSH: Sowa Rigpa (TTM)
+Fever/cough: Public AYUSH: Sowa Rigpa (TTM)
+Fever/cough: Public AYUSH: Other
+Fever/cough: Public AYUSH: Other
+Fever/cough: Public AYUSH: Other
+Fever/cough: Private AYUSH: Ayurveda
+Fever/cough: Private AYUSH: Ayurveda
+Fever/cough: Private AYUSH: Ayurveda
+Fever/cough: Private AYUSH: Yoga and naturopathy
+Fever/cough: Private AYUSH: Yoga and naturopathy
+Fever/cough: Private AYUSH: Yoga and naturopathy
+Fever/cough: Private AYUSH: Unani
+Fever/cough: Private AYUSH: Unani
+Fever/cough: Private AYUSH: Unani
+Fever/cough: Private AYUSH: Siddha
+Fever/cough: Private AYUSH: Siddha
+Fever/cough: Private AYUSH: Siddha
+Fever/cough: Private AYUSH: Homeopathy
+Fever/cough: Private AYUSH: Homeopathy
+Fever/cough: Private AYUSH: Homeopathy
+Fever/cough: Private AYUSH: Sowa Rigpa (TTM)
+Fever/cough: Private AYUSH: Sowa Rigpa (TTM)
+Fever/cough: Private AYUSH: Sowa Rigpa (TTM)
+Fever/cough: Private AYUSH: Other
+Fever/cough: Private AYUSH: Other
+Fever/cough: Private AYUSH: Other
+First advice or treatment for fever/cough (public AYUSH)
+Column number
+Column number
+Column number
+Calendar
+Calendar
+Calendar
+Index to Birth History
+Index to Birth History
+Index to Birth History
+Index to Birth History
+"During the last 12  months, has (NAME) received any benefits from the anganwadi or ICDS centre?"
+"During the last 12  months, has (NAME) received any benefits from the anganwadi or ICDS centre?"
+"During the last 12  months, has (NAME) received any benefits from the anganwadi or ICDS centre?"
+"During the last 12  months, has (NAME) received any benefits from the anganwadi or ICDS centre?"
+"In the last 12 months, how often has (NAME)  received food from the anganwadi/ICDS centre?"
+"In the last 12 months, how often has (NAME)  received food from the anganwadi/ICDS centre?"
+"In the last 12 months, how often has (NAME)  received food from the anganwadi/ICDS centre?"
+"In the last 12 months, how often has (NAME)  received food from the anganwadi/ICDS centre?"
+"In the last 12 months, how often has (NAME)  had a health check-up from the anganwadi/ICDS centre?"
+"In the last 12 months, how often has (NAME)  had a health check-up from the anganwadi/ICDS centre?"
+"In the last 12 months, how often has (NAME)  had a health check-up from the anganwadi/ICDS centre?"
+"In the last 12 months, how often has (NAME)  had a health check-up from the anganwadi/ICDS centre?"
+"In the last 12 months, has (NAME) received any immunizations through the anganwadi/ICDS centre?"
+"In the last 12 months, has (NAME) received any immunizations through the anganwadi/ICDS centre?"
+"In the last 12 months, has (NAME) received any immunizations through the anganwadi/ICDS centre?"
+"In the last 12 months, has (NAME) received any immunizations through the anganwadi/ICDS centre?"
+"In the last 12 months, how often did (NAME) go to the anganwadi/ICDS centre for early childhood care or for preschool?"
+"In the last 12 months, how often did (NAME) go to the anganwadi/ICDS centre for early childhood care or for preschool?"
+"In the last 12 months, how often did (NAME) go to the anganwadi/ICDS centre for early childhood care or for preschool?"
+"In the last 12 months, how often did (NAME) go to the anganwadi/ICDS centre for early childhood care or for preschool?"
+"In the last 12 months, how often has (NAME's) weight been measured by the anganwadi/ICDS centre?"
+"In the last 12 months, how often has (NAME's) weight been measured by the anganwadi/ICDS centre?"
+"In the last 12 months, how often has (NAME's) weight been measured by the anganwadi/ICDS centre?"
+"In the last 12 months, how often has (NAME's) weight been measured by the anganwadi/ICDS centre?"
+"After (NAME) was weighed, did you ever receive counselling from the anganwadi/ICDS worker or ANM?"
+"After (NAME) was weighed, did you ever receive counselling from the anganwadi/ICDS worker or ANM?"
+"After (NAME) was weighed, did you ever receive counselling from the anganwadi/ICDS worker or ANM?"
+"After (NAME) was weighed, did you ever receive counselling from the anganwadi/ICDS worker or ANM?"
+"When you were pregnant with (NAME), did you receive any benefits from the anganwadi/ICDS centre?"
+"When you were pregnant with (NAME), did you receive any benefits from the anganwadi/ICDS centre?"
+"When you were pregnant with (NAME), did you receive any benefits from the anganwadi/ICDS centre?"
+"When you were pregnant with (NAME), did you receive any benefits from the anganwadi/ICDS centre?"
+Did you receive any of the following benefits:Supplementary food?
+Did you receive any of the following benefits:Supplementary food?
+Did you receive any of the following benefits:Supplementary food?
+Did you receive any of the following benefits:Supplementary food?
+Did you receive any of the following benefits:Health check-ups?
+Did you receive any of the following benefits:Health check-ups?
+Did you receive any of the following benefits:Health check-ups?
+Did you receive any of the following benefits:Health check-ups?
+Did you receive any of the following benefits:Health and nutrition education?
+Did you receive any of the following benefits:Health and nutrition education?
+Did you receive any of the following benefits:Health and nutrition education?
+Did you receive any of the following benefits:Health and nutrition education?
+When you were breastfeeding child did you receive any benefits from the anganwadi/ICDS centre?
+When you were breastfeeding child did you receive any benefits from the anganwadi/ICDS centre?
+When you were breastfeeding child did you receive any benefits from the anganwadi/ICDS centre?
+When you were breastfeeding child did you receive any benefits from the anganwadi/ICDS centre?
+Did you receive any of the following benefits:Supplementary food?
+Did you receive any of the following benefits:Supplementary food?
+Did you receive any of the following benefits:Supplementary food?
+Did you receive any of the following benefits:Supplementary food?
+Did you receive any of the following benefits:Health check-ups?
+Did you receive any of the following benefits:Health check-ups?
+Did you receive any of the following benefits:Health check-ups?
+Did you receive any of the following benefits:Health check-ups?
+Did you receive any of the following benefits:Health and nutrition education?
+Did you receive any of the following benefits:Health and nutrition education?
+Did you receive any of the following benefits:Health and nutrition education?
+Did you receive any of the following benefits:Health and nutrition education?

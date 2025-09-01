@@ -1,0 +1,339 @@
+Column Names
+Case Identification
+Country code and phase
+Cluster number
+Household number
+Respondent's line number (answering Household questionnaire)
+Ultimate area unit
+Household sample weight (6 decimals)
+Month of interview
+Year of interview
+Date of interview (CMC)
+Date of interview Century Day Code (CDC)
+Number of household members
+Number of eligible women in household
+Number of eligible men in household
+Number of de jure members
+Number of de facto members
+Number of children 5 and under (de jure)
+Result of household interview
+Day of interview
+Number of visits
+Interviewer identification
+Ever-married sample
+Primary sampling unit
+Sample strata for sampling errors
+Stratification used in sample design
+State
+Type of place of residence
+Household selected for male interview
+Household weight for male subsample (6 decimals)
+Field supervisor
+Number of eligible children for height and weight
+Cluster altitude in meters
+Total adults measured
+Household selected for hemoglobin
+Household selected for Domestic Violence module
+Language of questionnaire
+Language of interview
+Native language of respondent
+Translator used
+Time interview started (hhmm - 24 hour clock)
+Time interview ended (hhmm - 24 hour clock)
+Length of interview in minutes
+Number of visits for biomarker
+Day of biomarker visit
+Month of biomarker visit
+Year of biomarker visit
+Date of biomarker (CMC)
+Date of biomarker Century Day Code (CDC)
+Source of drinking water
+Time to get to water source (minutes)
+Type of toilet facility
+Has electricity
+Has radio
+Has television
+Has refrigerator
+Has bicycle
+Has motorcycle/scooter
+Has car/truck
+Main floor material
+Main wall material
+Main roof material
+Number of rooms used for sleeping
+Relationship structure
+Line number of head of household
+Sex of head of household
+Age of head of household
+Has telephone (land-line)
+Share toilet with other households
+Type of cooking fuel
+Has mosquito bed net for sleeping
+Place where household members wash their hands
+Presence of water at hand washing place
+Items present: Soap or detergent
+"Items present: Ash, mud, sand"
+Items present: None
+Result of salt test for iodine
+Anything done to water to make safe to drink
+Water usually treated by: boil
+Water usually treated by: add bleach/chlorine
+Water usually treated by: strain through a cloth
+Water usually treated by: use water filter
+Water usually treated by: solar disinfection
+Water usually treated by: let it stand and settle
+Water usually treated by: use alum
+Water usually treated by: electronic purifier
+Water usually treated by: other
+Water usually treated by: don't know
+Location of toilet facility
+Food cooked in the house/ separate building/ outdoors
+Household has separate room used as kitchen
+Has mobile telephone
+Has watch
+Has animal-drawn cart
+Has a computer
+Owns land usable for agriculture
+"Owns livestock, herds or farm animals"
+Has bank account
+Frequency household members smoke inside the house
+Wealth index combined
+Wealth index factor score combined (5 decimals)
+Wealth index for urban/rural
+Wealth index factor score for urban/rural (5 decimals)
+Number of mosquito bed nets
+Number of mosquito bed nets with specific information
+Number of children under mosquito bed net previous night
+Survey phase
+District number
+Household weight (6 decimals) (state level)
+Household weight - male subsample (6 decimals) (state level)
+Eligiblity for DBS collection
+Does any usual resident of your household suffer from tuberculosis?
+Does any member of this household including you have any disability?
+"In the past two weeks, was the water from this source not available for at least one full day?"
+What type of drainage facility does this household have?
+What is the religion of the head of the household?
+What is the caste or tribe of the head of the household?
+"Is this a scheduled caste, a scheduled tribe, other backward class, or none of them?"
+Mattress
+Pressure cooker
+Chair
+Cot or bed
+Table
+Electric fan
+Black and white television
+Colour television
+Sewing machine
+Internet
+Air conditioner/cooler
+Washing machine
+Water pump
+Thresher
+Tractor
+Does the room used as kitchen have any ventalation?
+Dispose the kitchen waste - let out into drain/sewer
+Dispose the kitchen waste - open drain
+Dispose the kitchen waste - closed drain
+Dispose the kitchen waste - reuse for garden or farming
+Dispose the kitchen waste - reuse for other domestic purposes
+Dispose the kitchen waste - manual collection
+Dispose the kitchen waste - other
+Does this household own this house or any other house?
+Who owns the house?
+Cows / bulls / buffaloes / yaks
+Camels
+Horses / donkeys / mules
+Goats or Sheep
+Pigs
+Chickens / ducks
+Is any usual member of this household covered by a health scheme or health insurance?
+Health insurance or scheme: Employees State Insurance Scheme
+Health insurance or scheme: Central Government Health Scheme
+Health insurance or scheme: State Health Insurance Scheme
+Health insurance or scheme: Rashtriya Swasthya Bima Yojana
+Health insurance or scheme: Community Health Insurance Programme
+Health insurance or scheme: other health insurance through employer
+Health insurance or scheme: medical reimbersement from employer
+Health insurance or scheme: other privately purchased commercial health insurance
+Health insurance or scheme: other
+"When members of your household get sick, where do they generally go for treatment?"
+Does this household have a BPL card?
+Did any usual member of this household die since January 2011?
+House type (as defined in NFHS-2 and 3)
+Household structure
+Wealth index within state
+Wealth index factor score within state (5 decimals)
+Line number
+Line number.1
+Line number.2
+Relationship to head
+Relationship to head.1
+Relationship to head.2
+Usual resident
+Usual resident.1
+Usual resident.2
+Slept last night
+Slept last night.1
+Slept last night.2
+Sex of household member
+Sex of household member.1
+Sex of household member.2
+Age of household members
+Age of household members.1
+Age of household members.2
+Highest educational level attained
+Highest educational level attained.1
+Highest educational level attained.2
+Education completed in single years
+Education completed in single years.1
+Education completed in single years.2
+Educational attainment
+Educational attainment.1
+Educational attainment.2
+Current marital status
+Current marital status.1
+"Currently, formerly, never married"
+"Currently, formerly, never married.1"
+Eligibility for female interview
+Eligibility for female interview.1
+Eligibility for female interview.2
+Eligibility for male interview
+Eligibility for male interview.1
+Eligibility for male interview.2
+Children eligibility for height/weight and hemoglobin
+Children eligibility for height/weight and hemoglobin.1
+Children eligibility for height/weight and hemoglobin.2
+Member attended school during current school year
+Member attended school during current school year.1
+Member attended school during current school year.2
+Educational level during current school year
+Educational level during current school year.1
+Educational level during current school year.2
+Education in single years - current school year
+Education in single years - current school year.1
+Education in single years - current school year.2
+Index to Household Schedule
+Index to Household Schedule.1
+Index to Household Schedule.2
+Current marital status [age 13+]
+Current marital status [age 13+].1
+Women age 15+
+Women age 15+.1
+Women age 15+.2
+Men age 15+
+Men age 15+.1
+Men age 15+.2
+Aadhaar card or Aadhaar number
+Aadhaar card or Aadhaar number.1
+Aadhaar card or Aadhaar number.2
+Smokes or uses tobacco
+Smokes or uses tobacco.1
+Drinks alcohol
+Drinks alcohol.1
+Suffers from TB
+Suffers from TB.1
+Suffers from TB.2
+30 minutes prior to BP measure: eaten
+30 minutes prior to BP measure: eaten.1
+"30 minutes prior to BP measure: had coffee, tea"
+"30 minutes prior to BP measure: had coffee, tea.1"
+30 minutes prior to BP measure: smoked any tobacco product
+30 minutes prior to BP measure: smoked any tobacco product.1
+30 minutes prior to BP measure: use any other type of tobacco
+30 minutes prior to BP measure: use any other type of tobacco.1
+Arm circumference
+Arm circumference.1
+Blood pressure monitor cuff size
+Blood pressure monitor cuff size.1
+Time of first BP reading: (hhmm - 24 hour clock)
+Time of first BP reading: (hhmm - 24 hour clock).1
+First SYSTOLIC reading
+First SYSTOLIC reading.1
+First DIASTOLIC reading
+First DIASTOLIC reading.1
+Blood pressure ever been checked previously
+Blood pressure ever been checked previously.1
+Told had high BP on two or more occasions by doctor or other health professional
+Told had high BP on two or more occasions by doctor or other health professional.1
+Currently taking a prescribed medicine to lower BP
+Currently taking a prescribed medicine to lower BP.1
+Time of second BP reading: (hhmm - 24 hour clock)
+Time of second BP reading: (hhmm - 24 hour clock).1
+Second SYSTOLIC reading
+Second SYSTOLIC reading.1
+Second DIASTOLIC reading
+Second DIASTOLIC reading.1
+Time of third BP reading: (hhmm - 24 hour clock)
+Time of third BP reading: (hhmm - 24 hour clock).1
+Third SYSTOLIC reading
+Third SYSTOLIC reading.1
+Third DIASTOLIC reading
+Third DIASTOLIC reading.1
+Time since last ate
+Time since last ate.1
+"Time since last drank, something other than plain water"
+"Time since last drank, something other than plain water.1"
+Blood glucose ever been checked
+Blood glucose ever been checked.1
+Told high blood glucose on two or more occations by doctor or other health professionals
+Told high blood glucose on two or more occations by doctor or other health professionals.1
+Currently taking a prescribed medicine to lower blood glucose
+Currently taking a prescribed medicine to lower blood glucose.1
+Time of blood glucose reading: (hhmm - 24 hour clock)
+Time of blood glucose reading: (hhmm - 24 hour clock).1
+Glucose level
+Glucose level.1
+Biomarker Unit selection
+Biomarker Unit selection.1
+Biomarker Unit selection.2
+Read consent statement - blood pressure
+Read consent statement - blood pressure.1
+Read consent statement - blood glucose
+Read consent statement - blood glucose.1
+Consent given for second blood pressure reading
+Consent given for second blood pressure reading.1
+Consent given for third blood pressure reading
+Consent given for third blood pressure reading.1
+Index to Household Schedule.3
+Woman's age in years
+Result of measurement - height/weight
+Fieldworker measurer code
+Date of birth (CMC)
+Completeness of HA32 information
+Under age 18
+Currently pregnant
+Hemoglobin level adjusted for altitude and smoking (g/dl - 1 decimal)
+Woman's highest educational level
+Woman's highest educational level (for preliminary and final report)
+Index to Household Schedule.4
+Man's age in years
+Fieldworker measurer code.1
+Date of birth (CMC).1
+Completeness of HB32 information
+Under age 18.1
+Read consent statement - hemoglobin
+Man's highest educational level
+Man's highest year of education
+Man's highest educational level (for preliminary and final report)
+Index to Household Schedule.5
+Index to Household Schedule.6
+Index to Household Schedule.7
+Type of Mosquito Bed Net(s) person slept under last night
+Type of Mosquito Bed Net(s) person slept under last night.1
+Type of Mosquito Bed Net(s) person slept under last night.2
+Net Designation Number (HMLIDX) for 1st net person slept under last night
+Net Designation Number (HMLIDX) for 1st net person slept under last night.1
+Net Designation Number (HMLIDX) for 1st net person slept under last night.2
+Corrected age from Individual file
+Corrected age from Individual file.1
+Corrected age from Individual file.2
+Flag for age from Individual file
+Flag for age from Individual file.1
+Flag for age from Individual file.2
+Person slept under an ever-treated net
+Person slept under an ever-treated net.1
+Person slept under an ever-treated net.2
+Person slept under an LLIN net
+Person slept under an LLIN net.1
+Person slept under an LLIN net.2
